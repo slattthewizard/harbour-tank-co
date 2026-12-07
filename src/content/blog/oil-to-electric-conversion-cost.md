@@ -58,6 +58,8 @@ Add up the rows that apply to your house and you'll have a more honest number th
 
 **Electric baseboards.** Simple, quiet, no outdoor unit to dig out of a drift. Also the most expensive way to heat a whole house through a Newfoundland winter. Most people who go this route pair baseboards in the bedrooms with a mini-split in the main room.
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Their figures are examples inside the market ranges above, not quotes.*
+
 Take a homeowner we'll call Marilyn in Mount Pearl. Her 1,100-square-foot bungalow had an oil furnace, a tank on a stand by the back door and a tag stamped 5-2027. She priced a ducted heat pump at $16,800 and a two-head ductless at $9,400. She went ductless, kept her existing baseboards for the two back bedrooms, paid $500 to have the outdoor tank taken out, and finished the whole job for just under $10,000. The ducted route would have cost nearly double, and she'd have needed a panel upgrade on top of it.
 
 ## The costs the heat pump quote doesn't mention

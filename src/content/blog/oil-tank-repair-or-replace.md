@@ -94,7 +94,7 @@ After the swap, the installer's licensed inspector inspects, tags and registers 
 
 Emergency or after-hours work varies by contractor, and we won't guess at a figure here. Insurance is a separate question. Whether a leak cleanup is covered depends on your policy wording, and our [insurance and leaks guide](/blog/does-insurance-cover-oil-tank-leaks/) explains what to ask.
 
-We're licensed and insured in Newfoundland and Labrador, and our crew works across St. John's and the Avalon. If your tank is leaking, send a photo of the tank and the tag through the [contact form](/#contact), or look at our [oil tank replacement](/oil-tank-replacement-st-johns/) page and get a free written estimate.
+We cover St. John's and the Avalon. If your tank is leaking, send a photo of the tank and the tag through the [contact form](/#contact), or look at our [oil tank replacement](/oil-tank-replacement-st-johns/) page and get a free written estimate.
 
 ## Frequently asked questions
 

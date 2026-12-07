@@ -79,6 +79,8 @@ One thing to take from the table: removal is built in. If a quote for a steel ta
 
 ## Three Avalon quotes, line by line
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
+
 **Marg in Kelligrews, Conception Bay South.** A January storm, a delivery truck in the driveway, and a note on the door: tag expired, can't fill. Marg had about a week of oil left and got two quotes. The first was a 200-gallon painted steel tank outside for $3,200, one page, with the removal, a new line, the whistle, and the tag and registration all listed. The second was a few hundred dollars less on paper, but there was no removal line anywhere. She phoned to ask. "Oh, add $500 for that." Now the second quote was the higher one. She took the first, the tank was swapped and tagged in a day, and the oil company was back the same week. The cheaper quote wasn't.
 
 **Derek in Torbay.** His house sits up the hill facing the water, and the salt spray gets into everything. The old steel tank had rust blooming along the bottom seam after 12 years. His quote gave him a choice: painted steel at $3,200 or fibreglass at $3,850. That's $650 more. Fibreglass can't rust, and its tag can run for decades instead of ten or fifteen years. Derek did the math: $650 spread across the life of the tank is a lot less than buying another steel tank the next time a tag runs out. He went fibreglass. If you're near the water, that's the comparison worth making, and there's more on it in our [fibreglass oil tank upgrade](/fibreglass-oil-tank-upgrade-st-johns/) page and our [steel vs fibreglass](/fibreglass-oil-tank-upgrade-st-johns/) guide.
@@ -100,7 +102,7 @@ Look for these.
 - **A rebate promise on a new oil tank.** The oil-to-heat-pump programs were for leaving oil, not for new tanks, and the main federal stream closed to new applications at the end of July 2026.
 - **No warranty in writing.** A verbal "we stand behind our work" isn't a warranty.
 
-One safety note: don't drain, disconnect or move a tank yourself to save a line on the quote. Heating oil that reaches the ground has to be reported under the province's [Environmental Protection Act](https://www.assembly.nl.ca/legislation/sr/statutes/e14-2.htm), cleanup runs far past the cost of any tank, and the regulations give you 10 days after a leak to have the old tank dealt with. If you smell oil, see a wet patch under the tank, or spot a drip at a fitting, stop and [call the 24/7 line](tel:+17098003117). We also have a page on what to do when your [delivery is refused](/blog/oil-delivery-refused/) and what an [expired tag emergency](/expired-oil-tank-emergency-st-johns/) looks like from the driveway.
+One safety note: don't drain, disconnect or move a tank yourself to save a line on the quote. Heating oil that reaches the ground has to be reported under the province's [Environmental Protection Act](https://www.assembly.nl.ca/legislation/sr/statutes/e14-2.htm), cleanup runs far past the cost of any tank, and the regulations give you 10 days after a leak to have the old tank dealt with. If you smell oil, see a wet patch under the tank, or spot a drip at a fitting, stop and [call (709) 800-3117](tel:+17098003117). We also have a page on what to do when your [delivery is refused](/blog/oil-delivery-refused/) and what an [expired tag emergency](/expired-oil-tank-emergency-st-johns/) looks like from the driveway.
 
 ## Questions to ask before you sign
 

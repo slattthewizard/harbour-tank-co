@@ -84,7 +84,7 @@ The $3,850 tanks are for people who want the long clock and the low drama. Tags 
 
 If the tank is going in a basement, we'd lean toward the double wall. If it's a standard outdoor swap on a house you'll sell soon, steel is fine and the extra money is better spent on a good stand and a clear vent.
 
-The department publishes the rules behind all of this. The full regulation text is on the [Assembly's site](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm), and the department's [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) explains the HOST program. If you'd rather talk it through, call [(709) 800-3117](tel:+17098003117) or send a photo of the tag through the [contact form](/#contact), and we'll tell you which type fits the house. Licensed and insured in Newfoundland and Labrador.
+The department publishes the rules behind all of this. The full regulation text is on the [Assembly's site](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm), and the department's [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) explains the HOST program. If you'd rather talk it through, call [(709) 800-3117](tel:+17098003117) or send a photo of the tag through the [contact form](/#contact), and we'll tell you which type fits the house.
 
 ## Frequently asked questions
 

@@ -87,7 +87,7 @@ A 200-gallon tank holds about 900 litres. Installed prices include removal of th
 
 Buying or selling with the tag in question? Our [guide to buying a house with an oil tank](/blog/buying-house-with-oil-tank/) lists the checks to run before closing. Confirmation of registration is often what a lawyer or insurer wants to see, and a tank of unknown age can't produce it.
 
-Ready to move? Read about [oil tank replacement](/oil-tank-replacement-st-johns/) in St. John's, or call [(709) 800-3117](tel:+17098003117) and ask for a free written estimate. For the department's own guidance on tags and registration, see its [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/). We're licensed and insured in Newfoundland and Labrador.
+Ready to move? Read about [oil tank replacement](/oil-tank-replacement-st-johns/) in St. John's, or call [(709) 800-3117](tel:+17098003117) and ask for a free written estimate. For the department's own guidance on tags and registration, see its [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/).
 
 ## Frequently asked questions
 

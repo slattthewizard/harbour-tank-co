@@ -80,7 +80,7 @@ We don't publish a price for the line. It depends on how long the run is, whethe
 
 What we can say is that a line replaced during a tank swap is simpler than one done on its own, because the old tank is out of the way and the inspector is already coming. A complete swap on a 200-gallon steel tank is $3,200 installed, and fibreglass is $3,850. Our [replacement cost guide](/oil-tank-replacement-cost/) has the figures.
 
-To get a clear estimate, tell us where the tank sits, which way the line runs and what you've noticed, and attach a photo. Or call [(709) 800-3117](tel:+17098003117). Either way you get a written estimate that spells out what's happening to the line. Licensed and insured in Newfoundland and Labrador.
+To get a clear estimate, tell us where the tank sits, which way the line runs and what you've noticed, and attach a photo. Or call [(709) 800-3117](tel:+17098003117). Either way you get a written estimate that spells out what's happening to the line.
 
 ## Frequently asked questions
 

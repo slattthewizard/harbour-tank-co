@@ -70,7 +70,7 @@ Start with how your house heats. Oil is the main heat? Choose 200 gallons. A hea
 
 Next, check the spot. Measure the space or the stairwell, and take a photo. If you're curious about something bigger, ask for a quote, because larger sizes are quoted case by case and the answer depends on your site.
 
-Then look at the tag on your current tank. If the date is close, the size decision and the replacement decision are the same conversation. Send a photo of the tag and the spot where the tank sits through the [contact form](/#contact) and get a free written estimate. Our [oil tank replacement](/oil-tank-replacement-st-johns/) page explains how a same-week swap works, and the [quote breakdown](/blog/oil-tank-quote-whats-included/) shows what to look for line by line.
+Then look at the tag on your current tank. If the date is close, the size decision and the replacement decision are the same conversation. Send a photo of the tag and the spot where the tank sits through the [contact form](/#contact) and get a free written estimate. Our [oil tank replacement](/oil-tank-replacement-st-johns/) page explains how a swap works, and the [quote breakdown](/blog/oil-tank-quote-whats-included/) shows what to look for line by line.
 
 Questions you want to ask out loud? Call [(709) 800-3117](tel:+17098003117) and we'll talk through it.
 

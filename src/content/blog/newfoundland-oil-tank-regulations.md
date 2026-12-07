@@ -58,7 +58,7 @@ Section 13 of the regulations says an oil company can't legally deliver fuel to 
 
 In practice, that means the driver isn't being difficult when the truck pulls away. They're following a rule that exists specifically to stop fuel going into a system nobody has confirmed is sound. We won't fault a driver for reading a tag correctly. Honestly, we would rather you found out from a tag than from a wet basement floor.
 
-If that has already happened to you this month, [the fuel truck wouldn't fill the tank](/blog/oil-delivery-refused/) walks through exactly why and what to book first. If you would rather skip straight to a new tank, our [oil tank replacement page](/oil-tank-replacement-st-johns/) covers same-week scheduling, and our [expired tank and emergency service page](/expired-oil-tank-emergency-st-johns/) is built for the version of this where the furnace is already cold.
+If that has already happened to you this month, [the fuel truck wouldn't fill the tank](/blog/oil-delivery-refused/) walks through exactly why and what to book first. If you would rather skip straight to a new tank, our [oil tank replacement page](/oil-tank-replacement-st-johns/) covers scheduling, and our [expired tank and emergency service page](/expired-oil-tank-emergency-st-johns/) is built for the version of this where the furnace is already cold.
 
 ## How long a tank is legally allowed to stay in service
 
@@ -82,7 +82,7 @@ If a leak is the reason you're disconnecting, section 18 compresses that same se
 
 Section 20 puts the licence requirement in one place, and it's narrower than most homeowners assume. It's inspection for registration that requires a licence, not installation and not sales. That means an installer, a fuel company or a handyman with a truck can sell you a tank and put it in the ground or against the wall. None of that makes it legal to fill.
 
-What registers a system is a licensed inspector, working alongside the installer, who inspects the finished job, tags it and files the registration with the department. On our installs, the installer's licensed inspector handles that part, so the new tag and the confirmation of registration land in your hands the same week the old tank leaves.
+What registers a system is a licensed inspector, working alongside the installer, who inspects the finished job, tags it and files the registration with the department. On our installs, the installer's licensed inspector handles that part, so the new tag and the confirmation of registration land in your hands once the new system is registered.
 
 That confirmation of registration is worth understanding on its own, because it isn't paperwork you file and forget. Insurance companies commonly ask for it before insuring a house with an oil tank, and a lawyer or realtor handling a sale asks for the same thing before closing. It's the inspector, not the installer, whose signature makes that document worth anything.
 

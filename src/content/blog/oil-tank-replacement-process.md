@@ -15,9 +15,9 @@ faq:
   - question: "What happens to the oil left in the old tank?"
     answer: "Whatever's left gets pumped out before the old tank comes off the property. Where the inspector allows it, that oil can be transferred into the new tank; otherwise it's disposed of properly. Either way, don't expect a credit line on the invoice for it, that's not how it works."
   - question: "Can the replacement be done in winter?"
-    answer: "Yes, and plenty of ours happen in January and February, often because a tag ran out or a tank failed in the cold. Snow and ice just mean the crew needs a cleared path, so shovelling ahead of time matters more in winter than in any other season."
+    answer: "Yes. Plenty of swaps happen in January and February, often because a tag ran out or a tank failed in the cold. Snow and ice just mean the crew needs a cleared path, so shovelling ahead of time matters more in winter than in any other season."
   - question: "How soon can I get a delivery after the swap?"
-    answer: "As soon as the inspector has tagged and registered the new system, which normally happens the same day the tank goes in. Once that registration is on file, there's nothing stopping the next delivery truck from filling it."
+    answer: "As soon as the inspector has tagged and registered the new system, which the installer arranges as part of the swap. Once that registration is on file, there's nothing stopping the next delivery truck from filling it."
 ---
 The stick comes up dry again, or the tag you read by torchlight last week says 9-2026, and either way you've made the call: the old tank is coming out. From the photo you send us to the new tag going up on the wall, the oil tank replacement process usually runs about one day, start to finish.
 
@@ -33,6 +33,8 @@ A few other things come up in that first call, too. Is the tank outdoor steel th
 
 The tag date isn't a guess and it isn't cosmetic. It's set by the [maximum service life table in the regulations](/blog/how-long-do-oil-tanks-last/), and it runs from the date on the registration, not from the day the tank starts looking rough. A tank can look fine and still be past its legal date. That's the whole reason the tag exists in the first place.
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
+
 Take a retired teacher in Torbay who checked the tag on her outdoor steel tank with a torch back in August and found it stamped 9-2026. She called in early September rather than waiting for the first cold snap, and by the second week her new tank was in, tagged and registered, well ahead of the fall rush.
 
 For the full picture of what a replacement covers, from removal through the new tag, see our [oil tank replacement page for St. John's and the Avalon](/oil-tank-replacement-st-johns/). What follows here's what happens once you've booked the day.
@@ -45,11 +47,11 @@ If you're keeping a smaller tank as backup behind a heat pump, the 100-gallon op
 
 We don't break down every fitting and line item in this article. For that, [see what's in a replacement quote](/blog/oil-tank-quote-whats-included/) before you sign anything. What matters here's that the installed price covers removal of the old tank, so you're not getting a second bill later for hauling it away.
 
-If you're weighing steel against fibreglass, that decision is worth its own read: [steel versus fibreglass, and how each one ages on the Avalon](/blog/steel-vs-fibreglass-oil-tank/). Most people decide it in the same call as the estimate. Once you sign off, we book a day, usually within the week.
+If you're weighing steel against fibreglass, that decision is worth its own read: [steel versus fibreglass, and how each one ages on the Avalon](/blog/steel-vs-fibreglass-oil-tank/). Most people decide it in the same call as the estimate. Once you sign off, we book a day.
 
 Most local outfits won't put a price on their website at all, so you're often guessing until someone's stood in your yard. We'd rather you have the number up front. It won't move once it's written down, and it won't change because the crew found something surprising once the old tank came out, unless that surprise is genuinely outside the scope of a standard swap, in which case we call you before doing anything extra, not after.
 
-If you just want the old tank gone and nothing going back in its place, that's a different job with different pricing. [Removal-only costs work differently](/blog/oil-tank-removal-cost/) from a full replacement. Otherwise, [send a photo of the tag through the contact form](/#contact) and we'll get you a written number, usually the same day.
+If you just want the old tank gone and nothing going back in its place, that's a different job with different pricing. [Removal-only costs work differently](/blog/oil-tank-removal-cost/) from a full replacement. Otherwise, [send a photo of the tag through the contact form](/#contact) and we'll get you a written number.
 
 ## The night before: what we need from you
 
@@ -71,10 +73,10 @@ Once the crew arrives, the job runs in a fixed order. Here's the rundown.
 | --- | --- | --- |
 | Written estimate and scheduling | Our office, from your photo of the tag | Send the tag photo, confirm tank size and location |
 | Clear a path, move vehicles | You, the night before | Shovel if needed, keep pets inside |
-| Pump out remaining oil | Our crew | Nothing, unless we need access to a locked area |
-| Disconnect and lift out the old tank | Our crew | Stay clear of the work area |
-| Check or replace the stand and pad | Our crew | None |
-| Set the new tank, line, filter, vent, whistle and gauge | Our crew | None |
+| Pump out remaining oil | Installer's crew | Nothing, unless we need access to a locked area |
+| Disconnect and lift out the old tank | Installer's crew | Stay clear of the work area |
+| Check or replace the stand and pad | Installer's crew | None |
+| Set the new tank, line, filter, vent, whistle and gauge | Installer's crew | None |
 | Inspection, tagging and registration | The installer's licensed inspector | Provide ID or ownership details if asked |
 | Handover of paperwork, book first delivery | Our office | Keep the confirmation of registration somewhere safe |
 
@@ -100,7 +102,7 @@ The [regulations](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060
 
 The old tank leaves the property the same day it comes out, on the same truck. That matters more than it sounds. The regulations give an owner 30 days to empty, dismantle and dispose of a disconnected tank, but when the old one rolls off site the same day, that clock never has a reason to start.
 
-Before the crew leaves, we book your first delivery on the new tank. If your tag's getting close and you'd rather not think about any of this again until spring, [call (709) 800-3117](tel:+17098003117) or get a free written estimate before the fall rush books the calendar solid. Keep the paperwork, the tag number and the confirmation of registration in the same drawer as your furnace records. You'll want it again at renewal, at tax time, or the day you decide to sell.
+Once the new tank is tagged, call your fuel company to book your first delivery. If your tag's getting close and you'd rather not think about any of this again until spring, [call (709) 800-3117](tel:+17098003117) or get a free written estimate before the fall rush books the calendar solid. Keep the paperwork, the tag number and the confirmation of registration in the same drawer as your furnace records. You'll want it again at renewal, at tax time, or the day you decide to sell.
 
 ## Frequently asked questions
 
@@ -111,7 +113,7 @@ Yes, for at least part of the day. Someone needs to point out the shutoff, answe
 Whatever's left gets pumped out before the old tank comes off the property. Where the inspector allows it, that oil can be transferred into the new tank; otherwise it's disposed of properly. Either way, don't expect a credit line on the invoice for it, that's not how it works.
 
 ### Can the replacement be done in winter?
-Yes, and plenty of ours happen in January and February, often because a tag ran out or a tank failed in the cold. Snow and ice just mean the crew needs a cleared path, so shovelling ahead of time matters more in winter than in any other season.
+Yes. Plenty of swaps happen in January and February, often because a tag ran out or a tank failed in the cold. Snow and ice just mean the crew needs a cleared path, so shovelling ahead of time matters more in winter than in any other season.
 
 ### How soon can I get a delivery after the swap?
-As soon as the inspector has tagged and registered the new system, which normally happens the same day the tank goes in. Once that registration is on file, there's nothing stopping the next delivery truck from filling it.
+As soon as the inspector has tagged and registered the new system, which the installer arranges as part of the swap. Once that registration is on file, there's nothing stopping the next delivery truck from filling it.

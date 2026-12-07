@@ -15,7 +15,7 @@ faq:
   - question: "Can I press the furnace reset button more than once?"
     answer: "Press it once. If the burner fires and stays lit, you're done. If it doesn't, a second press only pumps more oil into the chamber, and a delayed ignition can crack the chamber or send soot through the house. Leave it and call a tech."
   - question: "Will a delivery driver fill my tank if the HOST tag is expired?"
-    answer: "No. Newfoundland and Labrador's tank regulations bar delivery to a system without a valid, unexpired registration label, and the driver has to report it. If your tank runs dry and the tag is out of date, the fix is a new tank, not a delivery. We take those calls around the clock."
+    answer: "No. Newfoundland and Labrador's tank regulations bar delivery to a system without a valid, unexpired registration label, and the driver has to report it. If your tank runs dry and the tag is out of date, the fix is a new tank, not a delivery. Call and say the tag has expired, and you go to the front of the line."
   - question: "Why does my furnace keep clogging its filter?"
     answer: "Usually because the tank is making sludge faster than the filter can catch it. Water condenses in a half-empty steel tank, rust forms, bacteria grow where the oil meets the water, and the mess settles to the bottom right where the outlet pulls from. On a tank near or past its regulated life, a new tank is the only fix that lasts."
 ---
@@ -35,7 +35,7 @@ Here's the simple rule: if you smell raw oil in the basement, stop pressing butt
 
 No oil smell, no flame, pump pulling on nothing? Keep reading. The next seven checks go from the tank inward.
 
-One exception before you start. If the lockout comes with a delivery driver's refusal slip, or a tank that's past the expiry stamped on its HOST tag, skip the checklist and call us at [(709) 800-3117](tel:+17098003117). That's a different problem with a different fix, and the 24/7 line exists for exactly those nights.
+One exception before you start. If the lockout comes with a delivery driver's refusal slip, or a tank that's past the expiry stamped on its HOST tag, skip the checklist and call us at [(709) 800-3117](tel:+17098003117). That's a different problem with a different fix.
 
 ## Seven Things to Check When Your Furnace Isn't Getting Oil
 
@@ -46,6 +46,8 @@ Work through these in order, from the tank toward the burner.
 The float gauge on top of a steel tank sticks, reads high, and lies more often than you'd think, especially on an older tank with sludge in the bottom.
 
 Pull the gauge cap (it unscrews by hand on most tanks), slide a clean, dry length of dowel or a metre stick straight down to the bottom, and read the wet line. On a standard 200-gallon tank, anything under about 10 centimetres means the pickup tube may be sucking air, even though the tank isn't bone dry. If the gauge said a third and the stick says empty, you've found your problem, and you'll want to read [why oil tank gauges stop working](/blog/water-in-oil-tank/) before you trust it again.
+
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
 
 Dave in Kelligrews learned this the hard way last February. His gauge sat at a quarter all week. The furnace cut out on a Sunday night and the stick came up dry.
 
@@ -152,7 +154,7 @@ Press it once. If the burner fires and stays lit, you're done. If it doesn't, a 
 
 ### Will a delivery driver fill my tank if the HOST tag is expired?
 
-No. Newfoundland and Labrador's tank regulations bar delivery to a system without a valid, unexpired registration label, and the driver has to report it. If your tank runs dry and the tag is out of date, the fix is a new tank, not a delivery. We take those calls around the clock.
+No. Newfoundland and Labrador's tank regulations bar delivery to a system without a valid, unexpired registration label, and the driver has to report it. If your tank runs dry and the tag is out of date, the fix is a new tank, not a delivery. Call and say the tag has expired, and you go to the front of the line.
 
 ### Why does my furnace keep clogging its filter?
 

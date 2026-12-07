@@ -15,7 +15,7 @@ faq:
   - question: "My tag expired but the tank looks fine. Can I get it re-inspected instead of replaced?"
     answer: "For a mild-steel tank, no. The expiry on the tag reflects the maximum service life the regulations allow for that tank type, and a licensed inspector can't extend it. A new tank comes with a new tag, and for a 200-gallon steel tank that's about $3,200 installed with the old tank removed."
   - question: "How long will I be without oil after a refused delivery?"
-    answer: "From the first call to oil in the new tank is usually within the week, and often faster in an emergency. The tank gets swapped, the installer's licensed inspector tags and registers it, and then you rebook with your fuel company. In the meantime, run electric heaters and keep the furnace off if the tank runs dry so it doesn't lock out."
+    answer: "From the first call, the time to oil in the new tank depends on the installer's schedule, and expired-tag calls go to the front of the line. The tank gets swapped, the installer's licensed inspector tags and registers it, and then you rebook with your fuel company. In the meantime, run electric heaters and keep the furnace off if the tank runs dry so it doesn't lock out."
   - question: "Can I put oil in the tank myself from jerry cans until it's replaced?"
     answer: "No. Section 4(1) of the regulations prohibits operating a tank system that's past its allowed service life, and that applies whoever is pouring the oil. It's also risky with a tank that's been refused for a leak. Book the replacement, heat the house electrically for a few days, and get a proper delivery on a tank with a current tag."
 ---
@@ -23,7 +23,7 @@ The truck backed into the driveway, the driver walked around to the tank, looked
 
 If that's your morning, you haven't done anything wrong. An oil delivery refused in St. John's or anywhere on the Avalon almost always comes down to one of two things: the HOST tag on your tank has expired, or the driver spotted something on the tank itself that the regulations won't let them fill past. Either way, the driver isn't being difficult. They're following provincial law, and they have a duty to report what they saw.
 
-Below: why it happened, what the driver has to do next, how to keep the house warm, and what it takes to get the truck back in your driveway. Prices are St. John's figures in Canadian dollars. If the tank is already on empty, skip the reading and [call (709) 800-3117](tel:+17098003117). We answer expired-tag calls 24/7.
+Below: why it happened, what the driver has to do next, how to keep the house warm, and what it takes to get the truck back in your driveway. Prices are St. John's figures in Canadian dollars. If the tank is already on empty, skip the reading and [call (709) 800-3117](tel:+17098003117). Say the tag has expired and you go to the front of the line.
 
 ## Why oil delivery gets refused in Newfoundland
 
@@ -51,6 +51,8 @@ Two things you shouldn't do while you sort this out:
 
 - **Don't top up the tank from jerry cans.** Section 4(1) of the regulations prohibits operating a system that's past its allowed service life. The problem is the tank, not the oil level.
 - **Don't try to patch, weld or tighten a leaking tank yourself.** If the refusal was for a wet seam or a weeping fitting, leave it alone, put a tray or cat litter under it, and get a professional to look. A steel tank that's rusting from the inside can open up wider when you put a wrench on it.
+
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
 
 Picture a homeowner like Marjorie in Kelligrews. Her tag read 8-2026, which meant the tank was legal until the end of August. She had a delivery booked for the first week of September, and the driver refused it, a few days after the date. The tank was clean, the stand was level, nothing looked wrong, but the rule is the rule.
 
@@ -85,7 +87,7 @@ Here's what the replacement itself looks like, start to finish:
 3. **Old tank out.** Disconnected, drained, hauled away and disposed of. For an outdoor tank that's included in the replacement price.
 4. **New tank in.** On a sound stand and pad, with new lines if the old ones won't pass. Lines and stands show up as their own line on the estimate.
 5. **Inspection and tag.** The installer's licensed inspector checks the system, tags it and registers it with the province. That's included with the install, not a separate bill.
-6. **Rebook the delivery.** Call the fuel company with the new tag number and expiry date. From a refused delivery to oil in the new tank is usually within the week.
+6. **Rebook the delivery.** Call the fuel company with the new tag number and expiry date.
 
 The [oil tank replacement process post](/oil-tank-replacement-st-johns/) goes through each step in more detail, and our [oil tank replacement page](/oil-tank-replacement-st-johns/) covers the tank options and what's in the quote.
 
@@ -140,7 +142,7 @@ For a mild-steel tank, no. The expiry on the tag reflects the maximum service li
 
 ### How long will I be without oil after a refused delivery?
 
-From the first call to oil in the new tank is usually within the week, and often faster in an emergency. The tank gets swapped, the installer's licensed inspector tags and registers it, and then you rebook with your fuel company. In the meantime, run electric heaters and keep the furnace off if the tank runs dry so it doesn't lock out.
+From the first call, the time to oil in the new tank depends on the installer's schedule, and expired-tag calls go to the front of the line. The tank gets swapped, the installer's licensed inspector tags and registers it, and then you rebook with your fuel company. In the meantime, run electric heaters and keep the furnace off if the tank runs dry so it doesn't lock out.
 
 ### Can I put oil in the tank myself from jerry cans until it's replaced?
 

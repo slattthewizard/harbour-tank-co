@@ -19,7 +19,7 @@ Take a 14 gauge tank with an end or top outlet. Outside, it's ten years. Inside,
 
 For the full life explanation, our guide to [how long oil tanks last](/blog/how-long-do-oil-tanks-last/) covers every row. The point here is simple: inside beats outside on paper, every time, for the same tank. That doesn't make inside the right call for every house, as you'll see below.
 
-If you want to ask us about your own situation, you can [get a free written estimate](/#contact) and tell us where the tank sits now. Our [oil tank replacement page](/oil-tank-replacement-st-johns/) explains how a same-week swap works.
+If you want to ask us about your own situation, you can [get a free written estimate](/#contact) and tell us where the tank sits now. Our [oil tank replacement page](/oil-tank-replacement-st-johns/) explains how a swap works.
 
 ## The case for outside
 

@@ -48,6 +48,8 @@ An outdoor tank is the easy one, and the price shows it. Most Avalon homes have 
 
 For $500 the crew pumps out whatever oil is left, scrapes the sludge and water out of the bottom, disconnects the supply line and filter, and takes the tank off the stand. Fill and vent pipes get capped or pulled so no driver can ever fill a tank that isn't there. Then the stand, pad and tank leave on the truck, and the ground gets raked before we go.
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
+
 Take a homeowner we'll call Gerry in Torbay. His heat pump went in during the spring, and the installer disconnected the oil tank but left it standing. It sat by the driveway on its stand until Gerry got a letter reminding him about the 30-day rule. One phone call, one morning's work, $500 on the invoice, and the only sign a tank was ever there is a slightly greener patch of lawn.
 
 That's the typical outdoor job. If yours is on a stand by the house with a clear path to the road, $500 is the number to expect.
@@ -104,13 +106,13 @@ Why does waiting cost more? Three reasons.
 - **Closing day.** "I'll deal with it later" tends to become "the buyers' lawyer wants proof it's gone" the week before a sale. Insurers and realtors ask about tank registration all the time.
 - **Winter.** Digging a tank out of a snowdrift in January takes longer than lifting it off a dry stand in September, and after-hours calls carry rates that daytime bookings don't.
 
-If your tag has already expired and the driver has refused delivery, that's a different urgency again. Start with our [expired oil tank emergency](/expired-oil-tank-emergency-st-johns/) page, and if it's cold in the house, [call (709) 800-3117](tel:+17098003117). The line is answered around the clock.
+If your tag has already expired and the driver has refused delivery, that's a different urgency again. Start with our [expired oil tank emergency](/expired-oil-tank-emergency-st-johns/) page, and if it's cold in the house, [call (709) 800-3117](tel:+17098003117).
 
 A word on safety before you do anything yourself. Shutting the supply valve at the tank is fine if you can reach it easily. Anything past that, like disconnecting lines, moving a tank, or cutting one open, is a job for a crew with the right gear and a place to send the oil.
 
 Residual heating oil and sludge can't go in the garbage or down a drain, and a tank that's been "drained" still has enough in it to make a mess of a lawn or a basement floor. If you're wondering whether the old tank can just stay where it is, our post on [whether you can leave an old oil tank in place](/oil-tank-removal-st-johns/) answers that, and the answer is no.
 
-Get the estimate, get it in writing, and get the tank gone inside the 30 days. The [oil tank removal](/oil-tank-removal-st-johns/) page has the full process, and the phone works any hour.
+Get the estimate, get it in writing, and get the tank gone inside the 30 days. The [oil tank removal](/oil-tank-removal-st-johns/) page has the full process.
 
 ## Frequently Asked Questions
 

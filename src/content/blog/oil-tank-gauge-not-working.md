@@ -38,7 +38,7 @@ That simplicity is also why it fails quietly. The common causes are:
 
 The signs are easy to spot. The reading hasn't moved in weeks. The reading jumps when you tap the dome. The disc sits at full after a delivery of only a few hundred litres. Any one of those means the number on top of your tank is a guess, not a measurement.
 
-One caution before you touch anything. If you can see rust weeping through the paint, a wet patch under the tank, or a HOST tag with a date that's already passed, the gauge is the least of your worries. Skip the dipstick and call Harbour Tank Co's 24/7 line at [(709) 800-3117](tel:+17098003117). We'll send someone out to look and give you a free written estimate.
+One caution before you touch anything. If you can see rust weeping through the paint, a wet patch under the tank, or a HOST tag with a date that's already passed, the gauge is the least of your worries. Skip the dipstick and call Harbour Tank Co at [(709) 800-3117](tel:+17098003117). We'll send someone out to look and give you a free written estimate.
 
 ## Three Quick Checks Before You Grab a Stick
 
@@ -106,7 +106,7 @@ Here's the rough decision table. Prices for new tanks are our published installe
 | Dome fogged or cracked, tank sound | New gauge or dome | As above |
 | Water or heavy sludge on the stick | Tank service, possible pump-out and clean | Quoted case by case |
 | Tag expires within 12 months, tank otherwise fine | Replace the tank on your schedule | $3,200 painted steel, $3,850 fibreglass, installed |
-| Tag already expired or delivery refused | Replace the tank now | Same rates; call the 24/7 line |
+| Tag already expired or delivery refused | Replace the tank now | Same rates; call (709) 800-3117 |
 | Rust, wet spot, leaning stand | Stop using it, get it looked at today | Outdoor removal and disposal from $500; indoor quoted case by case |
 
 A homeowner in Kelligrews is a good example of the cheap end. The gauge read just under a quarter, so they called for a fill. The driver could only get 140 litres in before the tank was full, and they'd paid a delivery charge for what amounted to a top-up. The float had been stuck low for weeks. The furnace tech swapped the gauge on the next visit, a small part and a few minutes, and the tag was good until 2031.

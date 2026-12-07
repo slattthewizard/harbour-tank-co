@@ -48,7 +48,7 @@ Your lawyer and realtor know your market better than we do, so run the choice pa
 
 Swapping early has one big advantage: you control the timing. No closing date, no buyer's lawyer waiting on a certificate, and no February surprise on a tank that has to be done in a week.
 
-The installed prices include removal of the old tank. A 200-gallon painted steel tank is $3,200, and a 200-gallon tank holds about 900 litres. Fibreglass is $3,850, which is $650 more than steel. The [price guide](/oil-tank-replacement-cost/) has every figure in one place, and the [replacement page](/oil-tank-replacement-st-johns/) shows how a same-week swap works.
+The installed prices include removal of the old tank. A 200-gallon painted steel tank is $3,200, and a 200-gallon tank holds about 900 litres. Fibreglass is $3,850, which is $650 more than steel. The [price guide](/oil-tank-replacement-cost/) has every figure in one place, and the [replacement page](/oil-tank-replacement-st-johns/) shows how a swap works.
 
 The installer's licensed inspector inspects, tags and registers the new system, and that registration is normally part of the install price. Afterwards the inspector issues the confirmation of registration, which is the document a buyer's lawyer is most likely to ask for. Keep it with the deed papers.
 

@@ -92,7 +92,7 @@ If your situation sits somewhere in between, a written estimate covering both op
 
 The regulations themselves don't play favourites between the materials. Section 15 of the [Heating Oil Storage Tank System Regulations](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm) sets the maximum life for mild-steel tanks by gauge, outlet and location, and hands the administrator the discretion to set a longer life for fibreglass and non-mild-steel tanks, capped at fifty years. Either way, the [department's petroleum page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) is the source for how the HOST program and tagging work, if you want to read it straight from the province.
 
-None of this has to get decided alone at the kitchen table with a calculator. For every figure in this article gathered in one place, [oil tank replacement cost](/oil-tank-replacement-cost/) is the price guide, and [oil tank replacement in St. John's](/oil-tank-replacement-st-johns/) covers how a same-week swap runs. If you'd rather understand the rules before the price, [newfoundland oil tank regulations](/blog/newfoundland-oil-tank-regulations/) translates NLR 60/03 into plain English.
+None of this has to get decided alone at the kitchen table with a calculator. For every figure in this article gathered in one place, [oil tank replacement cost](/oil-tank-replacement-cost/) is the price guide, and [oil tank replacement in St. John's](/oil-tank-replacement-st-johns/) covers how a swap runs. If you'd rather understand the rules before the price, [newfoundland oil tank regulations](/blog/newfoundland-oil-tank-regulations/) translates NLR 60/03 into plain English.
 
 ## Frequently asked questions
 

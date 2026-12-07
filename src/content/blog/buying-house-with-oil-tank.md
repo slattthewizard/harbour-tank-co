@@ -33,7 +33,7 @@ So the question isn't just "does the house have oil heat." It's "does the tag on
 
 None of this shows up on the listing sheet. It shows up on a metal tag, usually on the side or shoulder of the tank, and most buyers walk right past it.
 
-If the tag tells you a swap is already overdue, our [oil tank replacement page for St. John's and the Avalon](/oil-tank-replacement-st-johns/) walks through what a same-week swap involves, so you know what you'd be arranging before you close.
+If the tag tells you a swap is already overdue, our [oil tank replacement page for St. John's and the Avalon](/oil-tank-replacement-st-johns/) walks through what a swap involves, so you know what you'd be arranging before you close.
 
 ## Reading the tag before your offer goes firm
 

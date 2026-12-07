@@ -61,7 +61,7 @@ Our [tag reading guide](/blog/how-to-read-host-tag/) explains the number and the
 
 Replacing a tank gives you a new tag, new line and a fresh start in the spot you want. It's also the moment to decide where the tank should live, because the new one goes wherever the plan says.
 
-Prices for that route are published. A 200-gallon painted steel tank is $3,200 installed, inside or outside, and that includes removing the old tank. A fibreglass tank is $3,850, and a Roth double-wall tank installed inside is $3,850. The [tank replacement page](/oil-tank-replacement-st-johns/) lays out how a same-week swap works, and the [fibreglass upgrade page](/fibreglass-oil-tank-upgrade-st-johns/) covers the longer-life options.
+Prices for that route are published. A 200-gallon painted steel tank is $3,200 installed, inside or outside, and that includes removing the old tank. A fibreglass tank is $3,850, and a Roth double-wall tank installed inside is $3,850. The [tank replacement page](/oil-tank-replacement-st-johns/) lays out how a swap works, and the [fibreglass upgrade page](/fibreglass-oil-tank-upgrade-st-johns/) covers the longer-life options.
 
 If the old tank is replaced rather than moved, the old tank has to be emptied, cleaned of sludge and residual oil, dismantled and disposed of, and the old piping removed or capped, all within 30 days of disconnecting it (s.16(3)). That's standard in a swap. Outdoor removal and disposal alone is $500, and the [removal page](/oil-tank-removal-st-johns/) covers it.
 

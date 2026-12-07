@@ -17,7 +17,7 @@ faq:
   - question: "How early should I book the first oil delivery?"
     answer: "Book it in September, or as soon as your fall walk-around is done, rather than waiting until the tank runs low. The fall rush fills up every installer's and supplier's schedule fast, and a tank that also needs a tag or a repair takes longer to sort out once everyone else is booked solid too."
   - question: "What if the tag expires in February?"
-    answer: "A tag with only a few months left doesn't mean an emergency in September, but it does mean this is the season to plan the swap rather than wait for the tank to expire mid-winter. Booking a same-week replacement now, while installers still have room on the schedule, is a lot easier than doing it after a driver has already refused a fill in the cold."
+    answer: "A tag with only a few months left doesn't mean an emergency in September, but it does mean this is the season to plan the swap rather than wait for the tank to expire mid-winter. Booking a replacement now, while installers still have room on the schedule, is a lot easier than doing it after a driver has already refused a fill in the cold."
 ---
 The dipstick comes up wetter and shorter than you expected, and it's only the third week of September. You wipe it down, stick it again, and start doing the math on how many weeks that buys you before the first real cold snap.
 
@@ -29,9 +29,11 @@ This isn't a professional inspection. It's a walk-around you can do yourself thi
 
 Start at the tag, not the tank. Every registered heating oil system in Newfoundland and Labrador carries a metal HOST tag with a six-digit number and an expiry stamped as month and year, something like 07-2028. That date is the one number on the whole tank that actually matters, because a delivery driver who reads an expired tag has to leave without filling.
 
-Picture a homeowner in Kelligrews doing exactly this walk-around on a Saturday in September. The tag on her outdoor tank reads 11-2026, two months away. She isn't due for a delivery yet, but she knows the fall rush will book up every installer on the Avalon within weeks, and she'd rather arrange a swap now than find out in November that nobody has a slot before the tank turns illegal to fill. She calls [(709) 800-3117](tel:+17098003117) that afternoon and has a written estimate in hand by Monday.
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
 
-If your tag reads next spring or later, you're fine for this winter and can move to the next item. If it reads this winter, or you can't find a tag at all, that's the one thing on this list that changes the whole plan. An [oil tank replacement](/oil-tank-replacement-st-johns/) booked in September is a routine same-week job. The same swap booked after the tank has already gone illegal, or after a driver has already refused a fill, moves into a different category entirely, and we'll get to that at the end of this list. The province's [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) has the background on the HOST program if you'd rather read the source than take our word for it.
+Picture a homeowner in Kelligrews doing exactly this walk-around on a Saturday in September. The tag on her outdoor tank reads 11-2026, two months away. She isn't due for a delivery yet, but she knows the fall rush will book up every installer on the Avalon within weeks, and she'd rather arrange a swap now than find out in November that nobody has a slot before the tank turns illegal to fill. She calls [(709) 800-3117](tel:+17098003117) that afternoon and asks for a written estimate.
+
+If your tag reads next spring or later, you're fine for this winter and can move to the next item. If it reads this winter, or you can't find a tag at all, that's the one thing on this list that changes the whole plan. An [oil tank replacement](/oil-tank-replacement-st-johns/) booked in September is a routine job. The same swap booked after the tank has already gone illegal, or after a driver has already refused a fill, moves into a different category entirely, and we'll get to that at the end of this list. The province's [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) has the background on the HOST program if you'd rather read the source than take our word for it.
 
 ## Stick the tank instead of trusting the gauge alone
 
@@ -104,4 +106,4 @@ Snow alone won't crush a properly supported steel or fibreglass tank, but a heav
 Book it in September, or as soon as your fall walk-around is done, rather than waiting until the tank runs low. The fall rush fills up every installer's and supplier's schedule fast, and a tank that also needs a tag or a repair takes longer to sort out once everyone else is booked solid too.
 
 ### What if the tag expires in February?
-A tag with only a few months left doesn't mean an emergency in September, but it does mean this is the season to plan the swap rather than wait for the tank to expire mid-winter. Booking a same-week replacement now, while installers still have room on the schedule, is a lot easier than doing it after a driver has already refused a fill in the cold.
+A tag with only a few months left doesn't mean an emergency in September, but it does mean this is the season to plan the swap rather than wait for the tank to expire mid-winter. Booking a replacement now, while installers still have room on the schedule, is a lot easier than doing it after a driver has already refused a fill in the cold.

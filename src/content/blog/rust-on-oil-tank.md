@@ -13,7 +13,7 @@ faq:
   - question: "Can I just paint over rust on my oil tank?"
     answer: "Yes, if it's surface rust with solid steel underneath. Wire-brush the loose rust off, wipe the area clean, and apply a rust-inhibiting metal paint in two thin coats. Don't paint over flaking, pitting, or anything damp, because paint hides the problem without fixing it, and the inspector will want to see bare metal anyway."
   - question: "Will a delivery driver refuse to fill a rusty oil tank?"
-    answer: "They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call the 24/7 line and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged."
+    answer: "They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call (709) 800-3117 and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged."
   - question: "Does rust mean my oil tank is leaking?"
     answer: "Not by itself. Surface rust and streaks from fittings are common on tanks with years of safe life left. What signals a leak is wet rust, a drop of oil in a pit, a stain on the pad or floor, or a fresh fuel smell near the bottom of the tank. If you see any of those, stop testing it yourself and get a licensed inspector to look at it."
   - question: "Is a fibreglass tank worth the extra money if rust is the problem?"
@@ -71,13 +71,15 @@ You don't need tools for this. Grab a flashlight, a clean rag, and a flattened c
 
 Here's the frustrating part. The rust you can see on the sides is usually the least of your problems. The steel that fails is the floor of the tank, and it fails from the inside.
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
+
 Gerald in Torbay found that out last February. His outdoor tank looked fine from the driveway, a bit of orange around the fill cap and nothing else. Then the delivery driver ran a hand along the underside and found a soft patch the size of a dinner plate at the low end. The tag still had four months on it. The driver refused the fill anyway, because the regulations say a driver who spots a deficiency has to report it, and no company wants its name on a spill.
 
 Gerald was down to a quarter tank in a cold snap. He got a written estimate the same day, and a 200-gallon painted steel tank went in for $3,200, old one hauled away in the price, before he ran dry. Not how anyone wants to spend February, but a lot cheaper than a cleanup.
 
 What made his tank go early? An end-outlet design that left water and sludge sitting on the floor, plus two summers sitting near empty. That's the perfect recipe for condensation.
 
-Indoor tanks aren't immune. Denise in Mount Pearl noticed a faint oil smell in her rec room in January. Her basement tank was 22 years old on a 25-year tag, so she assumed she had time. With a flashlight she found a damp rust ring around a pit on the underside and a stain on the concrete the size of a toonie. She called the emergency line, had the tank pumped down and disconnected, and had a Roth double-wall tank installed for $3,850 with the old one removed. Because she caught it as a drip and not a puddle, the floor cleanup was minor.
+Indoor tanks aren't immune. Denise in Mount Pearl noticed a faint oil smell in her rec room in January. Her basement tank was 22 years old on a 25-year tag, so she assumed she had time. With a flashlight she found a damp rust ring around a pit on the underside and a stain on the concrete the size of a toonie. She treated it as an emergency, had the tank pumped down and disconnected, and had a Roth double-wall tank installed for $3,850 with the old one removed. Because she caught it as a drip and not a puddle, the floor cleanup was minor.
 
 She also reported it to the province, which is the right move any time oil reaches the floor or the ground. The Pollution Prevention Division of [Environment and Climate Change NL](https://www.gov.nl.ca/ecc/env-protection/) handles petroleum storage and environmental emergencies, and our post on [what to do when an oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) walks through the first hour.
 
@@ -133,7 +135,7 @@ Yes, if it's surface rust with solid steel underneath. Wire-brush the loose rust
 
 ### Will a delivery driver refuse to fill a rusty oil tank?
 
-They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call the 24/7 line and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged.
+They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call (709) 800-3117 and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged.
 
 ### Does rust mean my oil tank is leaking?
 

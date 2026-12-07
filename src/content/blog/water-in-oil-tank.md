@@ -109,6 +109,8 @@ Once there's an inch or more, it's a pump-out job. The oil gets pumped off the t
 - Don't use a shop vac or any electric pump that isn't rated for fuel.
 - Don't ignore a frozen line by wrapping it in hardware-store heat tape. Get the water out instead.
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
+
 Picture a homeowner in Torbay. Call her Marie. Her furnace started cutting out in the first real cold of December, and the tech who came out found close to an inch of water in the tank and a filter full of rust. He pumped it, changed the filter, and got her heat back on.
 
 Two weeks later it happened again. When he looked closer, the tank was a 14-gauge end-outlet unit from 2017 with a tag due to expire the coming July. It wasn't a water problem anymore, it was a tank problem. She had it [replaced with a new 200-gallon steel tank](/oil-tank-replacement-st-johns/) for $3,200, old tank hauled away, and the water hasn't come back.
@@ -154,7 +156,7 @@ One more scenario. Say a couple in Bay Roberts, Pat and Sheila, put in a heat pu
 
 They'd meant to deal with it "eventually." Under the regulations, a disconnected tank has to be emptied and removed within 30 days, so eventually was already past due. Removal and disposal ran them $500, and the weep was caught before it turned into a spill on the lawn. If you've got a retired tank sitting in the yard, don't let water finish the job. [Book a removal](/oil-tank-removal-st-johns/) and be done with it.
 
-If you'd like a second set of eyes on your tank before winter, [call (709) 800-3117](tel:+17098003117) or [request a free estimate online](/#contact). We work with licensed, insured installers across St. John's, Mount Pearl, Paradise, CBS, Torbay, Portugal Cove-St. Philip's and out around the bay to Bay Roberts, and the emergency line is answered around the clock for leaking tanks and expired tags.
+If you'd like a second set of eyes on your tank before winter, [call (709) 800-3117](tel:+17098003117) or [request a free estimate online](/#contact). We cover St. John's, Mount Pearl, Paradise, CBS, Torbay, Portugal Cove-St. Philip's and out around the bay to Bay Roberts.
 
 ## Frequently Asked Questions
 

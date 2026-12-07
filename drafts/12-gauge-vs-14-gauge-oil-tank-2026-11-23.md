@@ -80,7 +80,7 @@ Then think past steel. Double-wall and non-mild-steel tanks, which means fibregl
 
 If you plan to be in the house for decades, the gap between a steel tank's 10 to 25 years and a tag that runs toward 2061 is the bigger story than 12 gauge vs 14. If you're staying a few years and selling, steel with a decent tag may be all you need.
 
-Ready for numbers on your own house? Send a photo of the tag and the tank's plate through the [contact form](/#contact) and get a free written estimate. The [oil tank replacement page](/oil-tank-replacement-st-johns/) explains how a same-week swap works. Whichever way you go, the installer's licensed inspector tags and registers the new system.
+Ready for numbers on your own house? Send a photo of the tag and the tank's plate through the [contact form](/#contact) and get a free written estimate. The [oil tank replacement page](/oil-tank-replacement-st-johns/) explains how a swap works. Whichever way you go, the installer's licensed inspector tags and registers the new system.
 
 ## Frequently asked questions
 

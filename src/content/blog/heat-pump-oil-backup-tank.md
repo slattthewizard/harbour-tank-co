@@ -21,7 +21,7 @@ faq:
 ---
 The heat pump carries the house from April clean through October, quiet and cheap, and most years you forget the oil furnace is even down there. Then a January northeaster comes off the water, the heat pump's output drops off the way it does in deep cold, and the oil furnace kicks on to pick up the slack. That's the deal with running a heat pump with oil backup on the Avalon: two systems sharing one job, and a tank out back that still needs a valid tag whether you burn three thousand litres a year or three hundred.
 
-It's a common spot to be in: a tag with an expiry that snuck up on them, a perfectly good oil furnace, a heat pump installed a year or two back, and no clear idea whether to keep the old 200-gallon tank, downsize, or drop oil altogether. If your tag is close to its date, our [same-week oil tank replacement](/oil-tank-replacement-st-johns/) covers exactly this situation, and you can call [(709) 800-3117](tel:+17098003117) for a written estimate before deciding anything.
+It's a common spot to be in: a tag with an expiry that snuck up on them, a perfectly good oil furnace, a heat pump installed a year or two back, and no clear idea whether to keep the old 200-gallon tank, downsize, or drop oil altogether. If your tag is close to its date, our [oil tank replacement](/oil-tank-replacement-st-johns/) covers exactly this situation, and you can call [(709) 800-3117](tel:+17098003117) for a written estimate before deciding anything.
 
 This article walks through the real decision: hundred-gallon or two-hundred, steel or fibreglass, and when backup oil stops making sense at all.
 

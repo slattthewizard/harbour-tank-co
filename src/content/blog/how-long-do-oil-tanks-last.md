@@ -23,7 +23,7 @@ You're on your knees behind the house, phone flashlight in one hand, squinting a
 
 It isn't really a guess. Newfoundland and Labrador regulates the service life of a heating oil tank under NLR 60/03, and the table in section 15 hands you an actual number based on where the tank sits, how it's built and what gauge of steel went into it. The clock runs from the date on the registration, not from how tired the tank looks.
 
-If you can't make sense of your own tag tonight, send a photo through the [contact form](/#contact) and we'll tell you plainly what it means before you lose sleep over it. And if the number does come back bad, our [oil tank replacement guide for St. John's and the Avalon](/oil-tank-replacement-st-johns/) covers what a same-week swap actually involves.
+If you can't make sense of your own tag tonight, send a photo through the [contact form](/#contact) and we'll tell you plainly what it means before you lose sleep over it. And if the number does come back bad, our [oil tank replacement guide for St. John's and the Avalon](/oil-tank-replacement-st-johns/) covers what a swap actually involves.
 
 ## How long a steel oil tank is legally allowed to last
 

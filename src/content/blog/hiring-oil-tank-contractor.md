@@ -31,7 +31,7 @@ Swapping a tank is a few hours of work with a truck, a pump and a crew. Plenty o
 
 Under the regulations, the owner of a new system has to register it (s.5(1)), and nobody may fill a system that isn't registered. No registration means no delivery. You can end up with a shiny new tank that no truck will touch.
 
-So the real job of a good installer is the part you don't see. They line up the licensed inspector, they handle the old tank properly, and they hand you a document at the end. Our [oil tank replacement](/oil-tank-replacement-st-johns/) work is built around that order of events, and we say "licensed and insured in Newfoundland and Labrador" because you should expect any installer to back up the same line with paper.
+So the real job of a good installer is the part you don't see. They line up the licensed inspector, they handle the old tank properly, and they hand you a document at the end. Our [oil tank replacement](/oil-tank-replacement-st-johns/) work is built around that order of events. Whoever you hire, expect them to show proof of insurance and to name the licensed inspector who will tag the tank.
 
 ## The inspector question comes first
 

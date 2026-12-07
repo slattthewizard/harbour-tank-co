@@ -33,6 +33,8 @@ Two rules do the heavy lifting. Section 13 says an oil company can't deliver fue
 
 That matters more here than in a lot of provinces, simply because so many homes on the Avalon still heat with oil. Between the salt air off the harbour, the freeze-thaw cycle every winter, and the sheer number of older tanks still in basements and backyards from Mount Pearl to Bay Roberts, the tag is the one place all of that gets translated into a plain date. You don't need to know how to inspect a tank to protect yourself. You just need to be able to read the tag that someone already inspected it against.
 
+*The homeowners in this article are composites built from common Avalon situations, not real customers. Prices are the published figures from our [cost guide](/oil-tank-replacement-cost/).*
+
 Selling a house is another common reason people finally read their tag closely. A homeowner we'll call Denise in Mount Pearl got a call from her lawyer three weeks before closing, asking for confirmation that the oil tank was registered. She'd lived in the house for twelve years and had never noticed the tag had a number at all. She found it, the confirmation went through, and closing happened on schedule. A [confirmation of registration](https://www.gov.nl.ca/eccc/env-protection/petroleum/) like that is often required by an insurance company, or by a lawyer or realtor handling a sale, and it starts with being able to read the tag in the first place.
 
 ## Where to find the tag and what's stamped on it
@@ -74,7 +76,7 @@ Nothing about the tank changes physically the day the date passes. What changes 
 
 Section 13 means the delivery driver won't fill an expired tank, full stop. Section 4 means running it anyway isn't a grey area. And once a tank is disconnected, section 16(3) gives the owner 30 days to have it emptied, cleaned of sludge, dismantled and hauled away, with piping capped and the site restored. If oil or water has gotten into the tank, section 18(5) shortens that whole sequence to 10 days.
 
-A homeowner we'll call Perry in Conception Bay South found this out the hard way this spring. His tag read "3-2026," and he'd meant to deal with it over the winter but didn't get around to it. The next scheduled delivery was refused on the spot, and he was down to a low tank with no fuel coming. Our post on [what happens when an oil delivery gets refused](/blog/oil-delivery-refused/) covers that exact moment. Perry called the [24/7 emergency line](/expired-oil-tank-emergency-st-johns/), had the old tank pumped down and hauled away, and had a new 200-gallon painted steel tank installed for $3,200, old one removed in the price, three days later.
+A homeowner we'll call Perry in Conception Bay South found this out the hard way this spring. His tag read "3-2026," and he'd meant to deal with it over the winter but didn't get around to it. The next scheduled delivery was refused on the spot, and he was down to a low tank with no fuel coming. Our post on [what happens when an oil delivery gets refused](/blog/oil-delivery-refused/) covers that exact moment. Perry [treated it as an emergency](/expired-oil-tank-emergency-st-johns/), had the old tank pumped down and hauled away, and had a new 200-gallon painted steel tank installed for $3,200, old one removed in the price, three days later.
 
 If your tag is already past its date, don't wait for a driver to make the decision for you. Call [(709) 800-3117](tel:+17098003117) and get ahead of it while you still have some fuel left to work with.
 

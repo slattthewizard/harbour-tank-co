@@ -37,7 +37,7 @@ Do these in order. None of them needs tools you don't already have.
 
 **5. No flames, no sparks.** No smoking, no lighting the woodstove, no running the dryer or a space heater in that room. Furnace oil is hard to ignite at room temperature, but you're not going to test that today.
 
-If the drip keeps coming with the valve closed, the tank shell has failed and there's no homeowner fix for that. Call us at [(709) 800-3117](tel:+17098003117). It's a 24/7 line and a leaking tank is exactly what it's for. We'll talk you through the next steps while you wait and get someone out to look, with a [free written estimate](/#contact) and no pressure.
+If the drip keeps coming with the valve closed, the tank shell has failed and there's no homeowner fix for that. Call us at [(709) 800-3117](tel:+17098003117). Say it's leaking and you go to the front of the line. We'll talk you through the next steps while you wait and get someone out to look, with a [free written estimate](/#contact) and no pressure.
 
 **Now find the source.** Wipe the wet area dry with a paper towel and watch where the first bead comes back. There are four usual suspects.
 
@@ -122,7 +122,7 @@ A few things we've seen that make a bad morning worse.
 
 **Don't assume the oil in the tank is lost money.** A contractor can often pump out what's clean and put it in the new tank. Ask.
 
-If you're in the middle of this right now, call [(709) 800-3117](tel:+17098003117), day or night. We'll walk you through the valve and the spill line if you haven't done them yet, and get a real person and a written estimate to your door.
+If you're in the middle of this right now, call [(709) 800-3117](tel:+17098003117). We'll walk you through the valve and the spill line if you haven't done them yet, and get a written estimate to your door.
 
 ## Frequently Asked Questions
 

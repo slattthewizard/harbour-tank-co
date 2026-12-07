@@ -85,7 +85,7 @@ When a tank comes out, the crew pumps out the oil, removes the sludge and residu
 
 If you only want the old tank gone, the [removal page](/oil-tank-removal-st-johns/) explains the 30-day rule. The [cost guide](/oil-tank-replacement-cost/) has every published price in one place.
 
-To talk it through, call [(709) 800-3117](tel:+17098003117) or send a photo of the filter bowl and the tag. We'll tell you whether cleaning has a place or whether the tank has had its day. Licensed and insured in Newfoundland and Labrador.
+To talk it through, call [(709) 800-3117](tel:+17098003117) or send a photo of the filter bowl and the tag. We'll tell you whether cleaning has a place or whether the tank has had its day.
 
 ## Frequently asked questions
 
