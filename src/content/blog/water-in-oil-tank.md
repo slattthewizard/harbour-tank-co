@@ -140,6 +140,9 @@ He went with a fibreglass tank at $3,850, with the old steel one gone the same d
 
 Not sure which column you're in? [Ask for a free written estimate](/#contact). We'll look at the tank, check the tag, and tell you straight whether it's a pump-out or a replacement. No pressure either way.
 
+Water and cold work together. Water that freezes in the line can look a lot like [heating oil gelling](/blog/heating-oil-gelling-cold-weather/), and a tank that keeps taking on water is usually past the point where [repair beats replacement](/blog/oil-tank-repair-or-replace/).
+
+
 ## Keeping Water Out for Good
 
 Whatever tank you end up with, a bit of attention keeps water from getting a foothold.

@@ -2,7 +2,7 @@
 title: "Oil to Electric Conversion Cost in Newfoundland: What It Really Costs to Switch in St. John's"
 navTitle: "Oil to Electric Conversion"
 metaTitle: "Oil to Electric Conversion Cost in Newfoundland (2026)"
-metaDescription: "Switching from oil to electric heat on the Avalon runs from about $5,000 to $25,000 depending on the system. See what's in the price, which rebates closed, and what to do with the tank."
+metaDescription: "Switching from oil to electric heat on the Avalon runs about $5,000 to $25,000. See what's in the price, which rebates closed, and what to do with the tank."
 primaryKeyword: "oil to electric conversion cost newfoundland"
 secondaryKeywords: "cost to convert oil to electric heat st johns, oil to heat pump conversion cost nl, switching from oil to electric heat newfoundland, oil furnace to heat pump cost, oil to electric rebate newfoundland"
 publishedDate: "2026-09-02"

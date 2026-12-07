@@ -113,6 +113,9 @@ A homeowner in Kelligrews is a good example of the cheap end. The gauge read jus
 
 The gauge is a cheap part. The real question is whether it's worth putting on that tank. If you'd rather have someone make that call in person, [book a free written estimate](/#contact) and we'll check the tag, the stand, the lines, and the gauge in one visit.
 
+If the gauge turns out to be the least of it, read [whether to repair or replace an oil tank](/blog/oil-tank-repair-or-replace/), and check [how old your oil tank is](/blog/how-old-is-my-oil-tank/) if the tag is missing.
+
+
 ## Keeping Track of Your Oil Through a St. John's Winter
 
 A working gauge is nice. A habit is better. Here's what keeps Avalon homes from running dry.

@@ -1,7 +1,7 @@
 ---
 title: "Heating Oil Gelling in the Cold: Why Outdoor Tanks Struggle and What Helps"
 navTitle: "Heating Oil Gelling in the"
-metaTitle: "Heating Oil Gelling in Cold Weather: What Helps | Harbour Tank"
+metaTitle: "Heating Oil Gelling in Cold Weather: What Helps"
 metaDescription: "Heating oil gelling can lock out your furnace with oil still in the tank. See why outdoor tanks struggle on the Avalon and what helps in a St. John's winter."
 primaryKeyword: "heating oil gelling"
 secondaryKeywords: "furnace oil gelling, oil tank freezing, furnace lockout cold weather, waxed oil filter, winter heating oil"

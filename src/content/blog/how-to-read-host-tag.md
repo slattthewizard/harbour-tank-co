@@ -82,6 +82,9 @@ If your tag is already past its date, don't wait for a driver to make the decisi
 
 The timeline gets tighter still if there's any sign of oil or water inside the tank. Section 18(5) compresses the whole disconnect-and-clean-up sequence to 10 days instead of 30 once that's happened, on top of another 30 days allowed for remediation of the site itself. That's not a schedule you want to be working against in a January cold snap, which is exactly why it pays to read the tag while the weather is still on your side rather than after a driver has already turned around in the driveway.
 
+No tag at all, or one too worn to read? Our guide on [how old is my oil tank](/blog/how-old-is-my-oil-tank/) covers the other ways to date a tank.
+
+
 ## What to do once you've read your tag
 
 If your tag has several years left and the tank looks sound, you're in good shape. Snap a photo of it now so you always have the number and date handy, and you won't be hunting for a flashlight the next time someone asks.
