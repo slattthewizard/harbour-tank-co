@@ -21,7 +21,7 @@ faq:
 ---
 The heat pump carries the house from April clean through October, quiet and cheap, and most years you forget the oil furnace is even down there. Then a January northeaster comes off the water, the heat pump's output drops off the way it does in deep cold, and the oil furnace kicks on to pick up the slack. That's the deal with running a heat pump with oil backup on the Avalon: two systems sharing one job, and a tank out back that still needs a valid tag whether you burn three thousand litres a year or three hundred.
 
-It's a common spot to be in: a tag with an expiry that snuck up on them, a perfectly good oil furnace, a heat pump installed a year or two back, and no clear idea whether to keep the old 200-gallon tank, downsize, or drop oil altogether. If your tag is close to its date, our [oil tank replacement](/oil-tank-replacement-st-johns/) covers exactly this situation, and you can call [(709) 800-3117](tel:+17098003117) for a written estimate before deciding anything.
+It's a common spot to be in: a tag with an expiry that snuck up on them, a perfectly good oil furnace, a heat pump installed a year or two back, and no clear idea whether to keep the old 200-gallon tank, downsize, or drop oil altogether. If your tag is close to its date, our [oil tank replacement](/oil-tank-replacement-st-johns/) covers exactly this situation, and you can call [(709) 800-8265](tel:+17098008265) for a written estimate before deciding anything.
 
 This article walks through the real decision: hundred-gallon or two-hundred, steel or fibreglass, and when backup oil stops making sense at all.
 
@@ -88,7 +88,7 @@ Consider a homeowner in Torbay whose heat pump has carried the house through the
 
 No program in Newfoundland and Labrador has ever paid for replacing an oil tank with another oil tank, and that hasn't changed. The money that did exist was for leaving oil behind. The federal [Oil to Heat Pump Affordability program](https://natural-resources.canada.ca/energy-efficiency/homes/canada-greener-homes-initiative/oil-heat-pump-affordability-program/24775) paid eligible lower-income households up to $10,000 toward a heat pump, but intake closed 31 July 2026 and approved applicants now have until 31 January 2027 to finish the work. The NL takeCHARGE Oil to Electric general stream closed the same way on 31 March 2026, though its low- and moderate-income stream keeps running to 31 March 2027.
 
-If you already have the heat pump and are just deciding what to do with the tank, none of that changes your math this fall. Budget the tank on its own: $3,100 for a hundred gallons, $3,200 for two hundred, or $3,850 for fibreglass, and check the department's [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) if anything about the tag itself is unclear. If you want the tank priced either way before the fall rush, call [(709) 800-3117](tel:+17098003117) for a free written estimate.
+If you already have the heat pump and are just deciding what to do with the tank, none of that changes your math this fall. Budget the tank on its own: $3,100 for a hundred gallons, $3,200 for two hundred, or $3,850 for fibreglass, and check the department's [petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) if anything about the tag itself is unclear. If you want the tank priced either way before the fall rush, call [(709) 800-8265](tel:+17098008265) for a free written estimate.
 
 ## Frequently asked questions
 

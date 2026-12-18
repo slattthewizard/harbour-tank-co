@@ -81,7 +81,7 @@ Take a typical Topsail Road split-level in Conception Bay South: the sellers add
 
 Whoever disconnected the tank owns that thirty-day clock. But you're the one who has to live with a rusting tank in the basement if nobody closes it out, so get it in writing rather than taking a verbal promise at the walk-through.
 
-If you'd rather talk it through than read another page, call [(709) 800-3117](tel:+17098003117) and describe what you found. We'll tell you honestly whether it's a five-minute fix, a negotiating point, or nothing at all.
+If you'd rather talk it through than read another page, call [(709) 800-8265](tel:+17098008265) and describe what you found. We'll tell you honestly whether it's a five-minute fix, a negotiating point, or nothing at all.
 
 ## Frequently asked questions
 

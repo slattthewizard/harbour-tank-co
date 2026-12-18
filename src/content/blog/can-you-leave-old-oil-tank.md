@@ -21,7 +21,7 @@ faq:
 ---
 The heat pump went in three years ago, the oil furnace got disconnected the same week, and the old steel tank out back never left. It still sits on its pad by the fence line, empty and rusting a little more with every northeaster off the harbour. If you're wondering whether you can leave an old oil tank in place once it's out of service, the short answer is no, not for long, and the province is specific about how long "not for long" actually means.
 
-Newfoundland's Heating Oil Storage Tank System Regulations give you a set number of days to decommission a tank once it stops being used, and a much shorter window if there has been a leak. Miss either window and the tank stops being a forgotten chore and starts being a liability, the kind an insurer or a buyer's lawyer will eventually ask about. If yours needs to come out, call [(709) 800-3117](tel:+17098003117) or start with our [oil tank removal service](/oil-tank-removal-st-johns/) and we'll walk you through what has to happen and by when.
+Newfoundland's Heating Oil Storage Tank System Regulations give you a set number of days to decommission a tank once it stops being used, and a much shorter window if there has been a leak. Miss either window and the tank stops being a forgotten chore and starts being a liability, the kind an insurer or a buyer's lawyer will eventually ask about. If yours needs to come out, call [(709) 800-8265](tel:+17098008265) or start with our [oil tank removal service](/oil-tank-removal-st-johns/) and we'll walk you through what has to happen and by when.
 
 ## No, you cannot simply leave an old oil tank in place
 
@@ -83,7 +83,7 @@ Our full breakdown of [oil tank removal cost](/blog/oil-tank-removal-cost/) cove
 
 There's no version of this where leaving an old oil tank in place gets cheaper the longer it sits there. The regulations give you 30 days after disconnection, or 10 after a leak, and neither window gets longer because the tank still looks fine from the driveway.
 
-If you disconnected a tank this year, or you just found out one has been sitting in the yard since before you owned the house, the honest move is to get it scheduled rather than wait for someone else to ask about it first. Call [(709) 800-3117](tel:+17098003117) for a free written estimate, and we'll tell you straight whether it's a simple outdoor job or something that needs a closer look before we quote it.
+If you disconnected a tank this year, or you just found out one has been sitting in the yard since before you owned the house, the honest move is to get it scheduled rather than wait for someone else to ask about it first. Call [(709) 800-8265](tel:+17098008265) for a free written estimate, and we'll tell you straight whether it's a simple outdoor job or something that needs a closer look before we quote it.
 
 ## Frequently asked questions
 

@@ -11,7 +11,7 @@ The truck backed into the driveway, the driver walked around to the tank, looked
 
 If that's your morning, you haven't done anything wrong. An oil delivery refused in St. John's or anywhere on the Avalon almost always comes down to one of two things: the HOST tag on your tank has expired, or the driver spotted something on the tank itself that the regulations won't let them fill past. Either way, the driver isn't being difficult. They're following provincial law, and they have a duty to report what they saw.
 
-Below: why it happened, what the driver has to do next, how to keep the house warm, and what it takes to get the truck back in your driveway. Prices are St. John's figures in Canadian dollars. If the tank is already on empty, skip the reading and [call (709) 800-3117](tel:+17098003117). We answer expired-tag calls 24/7.
+Below: why it happened, what the driver has to do next, how to keep the house warm, and what it takes to get the truck back in your driveway. Prices are St. John's figures in Canadian dollars. If the tank is already on empty, skip the reading and [call (709) 800-8265](tel:+17098008265). We answer expired-tag calls 24/7.
 
 ## Why oil delivery gets refused in Newfoundland
 
@@ -114,7 +114,7 @@ First, write down the expiry date on your new tag somewhere you'll see it. The f
 
 Second, look at the tank every fall before the first delivery. Legs, stand, pad, seams, filter, fill and vent pipes, and the line into the house. If you see rust bubbling under the paint, a lean, or a dark patch on the ground, deal with it before the driver does.
 
-If the tag on your tank is already past its date and you haven't been refused yet, don't wait for the slip on the door. [Call (709) 800-3117](tel:+17098003117) or [book a free estimate](/#contact), and we'll get the swap done on your schedule instead of the weather's.
+If the tag on your tank is already past its date and you haven't been refused yet, don't wait for the slip on the door. [Call (709) 800-8265](tel:+17098008265) or [book a free estimate](/#contact), and we'll get the swap done on your schedule instead of the weather's.
 
 ## Frequently Asked Questions
 

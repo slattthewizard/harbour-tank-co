@@ -83,7 +83,7 @@ Outside, brush snow off the vent and fill pipe after every big storm and keep th
 
 None of this replaces a licensed inspector, but it keeps small things small.
 
-If you're buying or selling, location matters because of the tag date. A tank that's inside gets a longer maximum life, which can mean more years on the tag. That's a point for the seller and a relief for the buyer. For the swap itself, call [(709) 800-3117](tel:+17098003117) and we'll talk through which placement suits your house.
+If you're buying or selling, location matters because of the tag date. A tank that's inside gets a longer maximum life, which can mean more years on the tag. That's a point for the seller and a relief for the buyer. For the swap itself, call [(709) 800-8265](tel:+17098008265) and we'll talk through which placement suits your house.
 
 The regulation text is public if you'd like to read it yourself. The full [NLR 60/03 regulation](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm) is posted by the House of Assembly.
 

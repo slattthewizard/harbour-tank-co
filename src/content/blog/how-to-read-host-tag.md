@@ -23,7 +23,7 @@ Somewhere on your oil tank there's a metal tag about the size of a hockey card, 
 
 The HOST tag Newfoundland law requires on every registered heating oil system carries a six-digit number and an expiry date, and both mean something specific under provincial regulation. Once you know what you're looking at, reading it takes about thirty seconds.
 
-This guide covers where to find the tag, how to read the number and the date stamped on it, what the province's own service-life table says about how long a tank is allowed to run, and what happens once that date passes. If you've already found a tag that's expired or close to it, you can skip ahead and call [(709) 800-3117](tel:+17098003117). That line is answered 24 hours a day for exactly this kind of thing.
+This guide covers where to find the tag, how to read the number and the date stamped on it, what the province's own service-life table says about how long a tank is allowed to run, and what happens once that date passes. If you've already found a tag that's expired or close to it, you can skip ahead and call [(709) 800-8265](tel:+17098008265). That line is answered 24 hours a day for exactly this kind of thing.
 
 ## Why the HOST tag on your oil tank matters in Newfoundland
 
@@ -78,7 +78,7 @@ Section 13 means the delivery driver won't fill an expired tank, full stop. Sect
 
 A homeowner we'll call Perry in Conception Bay South found this out the hard way this spring. His tag read "3-2026," and he'd meant to deal with it over the winter but didn't get around to it. The next scheduled delivery was refused on the spot, and he was down to a low tank with no fuel coming. Our post on [what happens when an oil delivery gets refused](/blog/oil-delivery-refused/) covers that exact moment. Perry [treated it as an emergency](/expired-oil-tank-emergency-st-johns/), had the old tank pumped down and hauled away, and had a new 200-gallon painted steel tank installed for $3,200, old one removed in the price, three days later.
 
-If your tag is already past its date, don't wait for a driver to make the decision for you. Call [(709) 800-3117](tel:+17098003117) and get ahead of it while you still have some fuel left to work with.
+If your tag is already past its date, don't wait for a driver to make the decision for you. Call [(709) 800-8265](tel:+17098008265) and get ahead of it while you still have some fuel left to work with.
 
 The timeline gets tighter still if there's any sign of oil or water inside the tank. Section 18(5) compresses the whole disconnect-and-clean-up sequence to 10 days instead of 30 once that's happened, on top of another 30 days allowed for remediation of the site itself. That's not a schedule you want to be working against in a January cold snap, which is exactly why it pays to read the tag while the weather is still on your side rather than after a driver has already turned around in the driveway.
 

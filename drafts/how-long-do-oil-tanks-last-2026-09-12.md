@@ -60,7 +60,7 @@ Snow load causes its own trouble. A roof that sheds a season's worth of snow dir
 
 Not every rust spot means the same thing, and guessing wrong in either direction costs you. Our piece on [which rust means replace and which is just cosmetic](/blog/rust-on-oil-tank/) is worth five minutes if you're standing in front of a tank right now trying to decide how worried to be.
 
-If a walk around your own tank turns up sinking legs, a leaning stand or rust that flakes off under a fingernail, don't wait for the fall rush to catch up with you. Call [(709) 800-3117](tel:+17098003117) and we'll tell you straight whether it's a swap-this-month situation or one to keep an eye on.
+If a walk around your own tank turns up sinking legs, a leaning stand or rust that flakes off under a fingernail, don't wait for the fall rush to catch up with you. Call [(709) 800-8265](tel:+17098008265) and we'll tell you straight whether it's a swap-this-month situation or one to keep an eye on.
 
 ## Why fibreglass and Roth tanks get tags stamped decades out
 
@@ -90,4 +90,4 @@ No. Section 15 sets a maximum service life, not a target an inspector can negoti
 There's no fixed formula the way there's for steel. Fibreglass and Roth double-wall tanks get a service life set by the province's administrator under sections 15(2) to (5), capped at 50 years, and some tags have been seen stamped out to 2061. Ask your installer what your specific tank's tag will read before you commit to one.
 
 ### What if there's no tag on the tank at all?
-No tag usually means the system was never registered, and a delivery driver can't legally fill it under section 13. That's not a gap you want to discover partway through a Newfoundland winter. Call [(709) 800-3117](tel:+17098003117) and we'll sort out what has to happen before your next delivery.
+No tag usually means the system was never registered, and a delivery driver can't legally fill it under section 13. That's not a gap you want to discover partway through a Newfoundland winter. Call [(709) 800-8265](tel:+17098008265) and we'll sort out what has to happen before your next delivery.

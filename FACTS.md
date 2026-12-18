@@ -91,5 +91,5 @@ Portugal Cove-St. Philip's, Bay Roberts (Spaniard's Bay, Harbour Grace, Carbonea
 only; never invent street or business names.
 
 ## Contact
-- Phone (709) 800-3117 is a PLACEHOLDER until a real number is bought. Email info@harbourtank.ca.
+- Phone (709) 800-8265 (tel:+17098008265) is the site's own Twilio line, bought 18 Dec 2026. Email info@harbourtank.ca.
 - Formspree endpoint: https://formspree.io/f/mdeozgwr (created 2026-09-02). GA4: G-S3P4MC25MN (properties/552627357), key events phone_click + form_submit_attempt.

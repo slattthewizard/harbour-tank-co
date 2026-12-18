@@ -23,7 +23,7 @@ Here's the simple rule: if you smell raw oil in the basement, stop pressing butt
 
 No oil smell, no flame, pump pulling on nothing? Keep reading. The next seven checks go from the tank inward.
 
-One exception before you start. If the lockout comes with a delivery driver's refusal slip, or a tank that's past the expiry stamped on its HOST tag, skip the checklist and call us at [(709) 800-3117](tel:+17098003117). That's a different problem with a different fix, and the 24/7 line exists for exactly those nights.
+One exception before you start. If the lockout comes with a delivery driver's refusal slip, or a tank that's past the expiry stamped on its HOST tag, skip the checklist and call us at [(709) 800-8265](tel:+17098008265). That's a different problem with a different fix, and the 24/7 line exists for exactly those nights.
 
 ## Seven Things to Check When Your Furnace Isn't Getting Oil
 
@@ -124,7 +124,7 @@ Most of this list is safe for a homeowner. These situations aren't. Put the tool
 
 A furnace tech handles the burner, the pump, the nozzle and the controls. A tank installer handles the tank, the stand, the line and the tag. Some outfits do both; many don't.
 
-If you're not sure which you need, call us at [(709) 800-3117](tel:+17098003117) and describe what you found. We'll point you the right way even if it's not our job, because the last thing you need on a cold night is a second wrong call.
+If you're not sure which you need, call us at [(709) 800-8265](tel:+17098008265) and describe what you found. We'll point you the right way even if it's not our job, because the last thing you need on a cold night is a second wrong call.
 
 If it is a tank, we'll come out, look at it, and give you a free written estimate before anyone touches anything. You can see what a [full tank replacement in St. John's](/oil-tank-replacement-st-johns/) involves, from the first visit to the new tag.
 

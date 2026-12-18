@@ -11,7 +11,7 @@ The estimate is on the kitchen table, the tag on your tank runs out in a few mon
 
 That's the moment to slow down and work out how to choose an oil tank installer, because a swap that looks fine in the yard can still fail on paper. The price matters. Who signs the paperwork at the end matters more.
 
-If you'd rather have straight answers to every question below before you commit to anyone, call [(709) 800-3117](tel:+17098003117) or [get a free written estimate](/#contact) and hold us to them.
+If you'd rather have straight answers to every question below before you commit to anyone, call [(709) 800-8265](tel:+17098008265) or [get a free written estimate](/#contact) and hold us to them.
 
 ## Why choosing an oil tank installer comes down to paperwork
 

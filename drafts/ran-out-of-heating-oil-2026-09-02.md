@@ -11,7 +11,7 @@ It's half past ten on a January night, the wind is howling down Topsail Road, an
 
 If you ran out of heating oil tonight, here's the good news. In most St. John's homes you can be warm again inside an hour with a jerry can, a small wrench, and about fifteen minutes of patience. The bad news is that a dry tank has a habit of turning into a bigger job, and sometimes it turns up a problem you didn't know you had.
 
-One thing first. If you already know your tag has expired, skip the reading and [call (709) 800-3117](tel:+17098003117). The emergency line runs around the clock, and a refused delivery in the middle of winter is exactly what it's there for.
+One thing first. If you already know your tag has expired, skip the reading and [call (709) 800-8265](tel:+17098008265). The emergency line runs around the clock, and a refused delivery in the middle of winter is exactly what it's there for.
 
 ## Step 1: Make Sure You Actually Ran Out of Heating Oil
 
@@ -97,7 +97,7 @@ Plenty of homes in Paradise have a heat pump and only keep the oil for the colde
 
 If a driver has refused your tank, our [expired tank emergency service](/expired-oil-tank-emergency-st-johns/) covers exactly this situation, and our [oil tank replacement page](/oil-tank-replacement-st-johns/) explains how a swap goes from first call to new tag. The full breakdown is in [what a replacement costs](/oil-tank-replacement-cost/).
 
-If you've read your tag tonight and your heart sank, [call (709) 800-3117](tel:+17098003117). Estimates are free and in writing, and we'll tell you straight what your options are.
+If you've read your tag tonight and your heart sank, [call (709) 800-8265](tel:+17098008265). Estimates are free and in writing, and we'll tell you straight what your options are.
 
 ## How to Never Run Out of Heating Oil Again
 

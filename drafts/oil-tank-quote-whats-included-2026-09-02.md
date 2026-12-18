@@ -21,7 +21,7 @@ The regulations also put a clock on the old tank. Within 30 days of disconnectin
 
 So a quote in this province really has three jobs: the new tank, the old tank, and the paperwork. Miss any one of them and there's a second bill coming.
 
-If you're staring at an expiry date and a blank page, [call (709) 800-3117](tel:+17098003117). We'll set up a free written estimate, and written means written. You'll see every line before anyone shows up with a truck.
+If you're staring at an expiry date and a blank page, [call (709) 800-8265](tel:+17098008265). We'll set up a free written estimate, and written means written. You'll see every line before anyone shows up with a truck.
 
 ## The lines every oil tank replacement quote should show
 
@@ -88,7 +88,7 @@ Look for these.
 - **A rebate promise on a new oil tank.** The oil-to-heat-pump programs were for leaving oil, not for new tanks, and the main federal stream closed to new applications at the end of July 2026.
 - **No warranty in writing.** A verbal "we stand behind our work" isn't a warranty.
 
-One safety note: don't drain, disconnect or move a tank yourself to save a line on the quote. Heating oil that reaches the ground has to be reported under the province's [Environmental Protection Act](https://www.assembly.nl.ca/legislation/sr/statutes/e14-2.htm), cleanup runs far past the cost of any tank, and the regulations give you 10 days after a leak to have the old tank dealt with. If you smell oil, see a wet patch under the tank, or spot a drip at a fitting, stop and [call the 24/7 line](tel:+17098003117). We also have a page on what to do when your [delivery is refused](/blog/oil-delivery-refused/) and what an [expired tag emergency](/expired-oil-tank-emergency-st-johns/) looks like from the driveway.
+One safety note: don't drain, disconnect or move a tank yourself to save a line on the quote. Heating oil that reaches the ground has to be reported under the province's [Environmental Protection Act](https://www.assembly.nl.ca/legislation/sr/statutes/e14-2.htm), cleanup runs far past the cost of any tank, and the regulations give you 10 days after a leak to have the old tank dealt with. If you smell oil, see a wet patch under the tank, or spot a drip at a fitting, stop and [call the 24/7 line](tel:+17098008265). We also have a page on what to do when your [delivery is refused](/blog/oil-delivery-refused/) and what an [expired tag emergency](/expired-oil-tank-emergency-st-johns/) looks like from the driveway.
 
 ## Questions to ask before you sign
 

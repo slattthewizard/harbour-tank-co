@@ -48,7 +48,7 @@ With the grant question settled, the number you need to plan around is the one f
 
 Removal on its own, for an outdoor domestic tank with nothing new going in its place, is $500. An indoor or basement removal has no published figure, so we'll say plainly: that one gets quoted case by case, and we aren't going to invent a range to fill the gap.
 
-Call [(709) 800-3117](tel:+17098003117) if you want those numbers matched to your actual tank, indoors or out, steel or fibreglass, before you commit to anything. Most local outfits won't put a price on their website at all, so a written quote is worth asking for regardless of who does the work.
+Call [(709) 800-8265](tel:+17098008265) if you want those numbers matched to your actual tank, indoors or out, steel or fibreglass, before you commit to anything. Most local outfits won't put a price on their website at all, so a written quote is worth asking for regardless of who does the work.
 
 Take a typical case: a couple closing on a Topsail Road split-level find a tag stamped 3-2027 during the home inspection. There's no rebate coming to help with that swap, whenever they book it. There's a real number, though, and it's one of the four above.
 
@@ -72,7 +72,7 @@ Outdoor removal on its own is $500, the same figure whether the tank was disconn
 
 Programs open and close. We aren't going to promise you that a tank rebate is coming, because nothing we can verify says one is, and it wouldn't be honest to hint otherwise. Budget the real number, get a written estimate before the fall rush fills the schedule, and treat fibreglass as the only rebate that's on the table.
 
-Call [(709) 800-3117](tel:+17098003117) or send a photo of your tag through the [contact form](/#contact) for a free written estimate, steel or fibreglass, before the first frost makes the decision for you.
+Call [(709) 800-8265](tel:+17098008265) or send a photo of your tag through the [contact form](/#contact) for a free written estimate, steel or fibreglass, before the first frost makes the decision for you.
 
 ## Frequently asked questions
 

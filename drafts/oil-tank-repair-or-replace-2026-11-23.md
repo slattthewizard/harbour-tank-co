@@ -9,7 +9,7 @@ secondary_keywords: "can a leaking oil tank be repaired, oil tank leak repair, p
 
 The stick comes up wet at the bottom, there's a dark stain on the gravel, and the furnace is still humming away. Every homeowner in that spot asks the same thing: is this an oil tank repair or replace situation? If the leak is in the tank shell itself, the answer is replace, and it's kinder to hear that from us now than from a delivery driver later.
 
-This guide separates the fixes that are real from the ones that only look like fixes. Plenty of things on an oil system can be repaired, and often are. The tank wall isn't one of them. If you'd rather talk it through, call [(709) 800-3117](tel:+17098003117) and we'll tell you which side of the line you're on, usually from a couple of photos.
+This guide separates the fixes that are real from the ones that only look like fixes. Plenty of things on an oil system can be repaired, and often are. The tank wall isn't one of them. If you'd rather talk it through, call [(709) 800-8265](tel:+17098008265) and we'll tell you which side of the line you're on, usually from a couple of photos.
 
 ## What the regulations say once a tank leaks
 

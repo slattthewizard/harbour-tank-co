@@ -94,4 +94,4 @@ You can't skip the inspection. Under s.5(3) nobody may use or fill a new or alte
 You'll get written notice listing the deficiencies, and you're responsible for correcting them. If the administrator orders a re-inspection, you get 30 days to fix the items. Under s.20(4)(b) the inspector should only recommend repairs or replacement that are necessary.
 
 ### Do I need to be home for the inspection?
-It's easiest if you are, or if someone can give access to the tank, the piping and the furnace connection. Ask your installer how they handle it. The paperwork afterwards is the part you want to keep, so make sure the certificate reaches you. Questions about your own tag? Call [(709) 800-3117](tel:+17098003117) and we'll talk it through.
+It's easiest if you are, or if someone can give access to the tank, the piping and the furnace connection. Ask your installer how they handle it. The paperwork afterwards is the part you want to keep, so make sure the certificate reaches you. Questions about your own tag? Call [(709) 800-8265](tel:+17098008265) and we'll talk it through.

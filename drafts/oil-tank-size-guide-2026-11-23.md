@@ -9,7 +9,7 @@ secondary_keywords: "oil tank sizes, 200 gallon oil tank, 100 gallon oil tank, h
 
 The driver tops you up, the invoice lands, and by the third week of January you're squinting at the gauge again. Or your tag is running out and the quote on the table asks one thing you haven't thought about: what size oil tank do I need this time around? It's a fair question, and the Avalon has a pretty clear default.
 
-Most full-oil homes here run a 200-gallon tank, about 900 litres. If oil is only the backup behind a heat pump, a 100-gallon tank, about 450 litres, is usually plenty. Not sure which side you're on? Call [(709) 800-3117](tel:+17098003117) and we'll sort it out in a few minutes.
+Most full-oil homes here run a 200-gallon tank, about 900 litres. If oil is only the backup behind a heat pump, a 100-gallon tank, about 450 litres, is usually plenty. Not sure which side you're on? Call [(709) 800-8265](tel:+17098008265) and we'll sort it out in a few minutes.
 
 ## Why 200 gallons is the Avalon default
 
@@ -72,7 +72,7 @@ Next, check the spot. Measure the space or the stairwell, and take a photo. If y
 
 Then look at the tag on your current tank. If the date is close, the size decision and the replacement decision are the same conversation. Send a photo of the tag and the spot where the tank sits through the [contact form](/#contact) and get a free written estimate. Our [oil tank replacement](/oil-tank-replacement-st-johns/) page explains how a swap works, and the [quote breakdown](/blog/oil-tank-quote-whats-included/) shows what to look for line by line.
 
-Questions you want to ask out loud? Call [(709) 800-3117](tel:+17098003117) and we'll talk through it.
+Questions you want to ask out loud? Call [(709) 800-8265](tel:+17098008265) and we'll talk through it.
 
 ## Frequently asked questions
 

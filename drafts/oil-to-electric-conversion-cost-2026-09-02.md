@@ -13,7 +13,7 @@ Here's the short version. The oil to electric conversion cost in Newfoundland ru
 
 That's a wide range because "going electric" means four different things depending on the house. This guide breaks down each option, the costs the heat pump quote tends to leave out, what's left of the rebates, and what to do with the oil tank when the truck stops coming.
 
-One thing up front: we don't install heat pumps. We replace and remove oil tanks. So the heat pump figures here are the ballpark ranges Avalon homeowners are seeing in 2026, and your written quotes will decide the real number. The tank figures are ours, and we stand behind them. If it's the tank half that's holding you up, [call (709) 800-3117](tel:+17098003117) and we'll put a number on it for free.
+One thing up front: we don't install heat pumps. We replace and remove oil tanks. So the heat pump figures here are the ballpark ranges Avalon homeowners are seeing in 2026, and your written quotes will decide the real number. The tank figures are ours, and we stand behind them. If it's the tank half that's holding you up, [call (709) 800-8265](tel:+17098008265) and we'll put a number on it for free.
 
 ## Oil to electric conversion cost in Newfoundland: the 2026 numbers
 
@@ -96,7 +96,7 @@ Whatever electric route you take, the tank needs a decision, and the province gi
 
 **Leave it.** This is the one that gets people. A disconnected tank sitting in the yard past the 30 days is a compliance problem, and an old steel tank left full of sludge can leak into the ground long after you've forgotten it. If the tank is already leaking or you can smell oil, stop and call a professional right away, because a spill on the Avalon is a cleanup job measured in thousands, not hundreds.
 
-Draining, cutting or moving an oil tank isn't a DIY job either. There's residual oil in every seam, sludge that has to go to a waste-oil handler and not down the floor drain, and fumes in an enclosed basement. If you want the tank half of your conversion done right and put in writing, [call (709) 800-3117](tel:+17098003117) for a free estimate anywhere on the Northeast Avalon, CBS or Conception Bay North. And if you'd rather keep oil for now and just need the tank sorted, our [oil tank replacement page](/oil-tank-replacement-st-johns/) has the current install prices.
+Draining, cutting or moving an oil tank isn't a DIY job either. There's residual oil in every seam, sludge that has to go to a waste-oil handler and not down the floor drain, and fumes in an enclosed basement. If you want the tank half of your conversion done right and put in writing, [call (709) 800-8265](tel:+17098008265) for a free estimate anywhere on the Northeast Avalon, CBS or Conception Bay North. And if you'd rather keep oil for now and just need the tank sorted, our [oil tank replacement page](/oil-tank-replacement-st-johns/) has the current install prices.
 
 ## Frequently Asked Questions
 

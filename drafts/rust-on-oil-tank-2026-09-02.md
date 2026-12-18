@@ -21,7 +21,7 @@ The inside has it worse. Every time the tank sits half empty through a mild spel
 
 The province doesn't leave this to guesswork. Under the [Heating Oil Storage Tank System Regulations, 2003](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm), every registered tank in Newfoundland and Labrador carries a HOST tag with an expiry date. That date is based on the tank's steel gauge, outlet position and location, not on how it looks. A tank can be gleaming and still be illegal to fill, and a scruffy one can have years left. We'll come back to that.
 
-One thing before you go further. If the rust you found is wet, if there's a bead of oil sitting in it, or if you can smell fuel near the tank, stop reading and call [(709) 800-3117](tel:+17098003117). That line's answered 24 hours a day, and a weeping tank in a St. John's winter isn't something to sleep on.
+One thing before you go further. If the rust you found is wet, if there's a bead of oil sitting in it, or if you can smell fuel near the tank, stop reading and call [(709) 800-8265](tel:+17098008265). That line's answered 24 hours a day, and a weeping tank in a St. John's winter isn't something to sleep on.
 
 ## The four kinds of rust you'll see on a rusty oil tank
 
@@ -88,7 +88,7 @@ Fibreglass and double-wall tanks get a much longer life set by the administrator
 
 Two things follow from that table. First, those numbers are maximums, not guarantees. A badly rusted tank with years left on the tag can still be failed by the inspector or refused by the driver, which is what happened to Gerald. Second, once the tag expires, looks don't matter. Section 13 says heating oil can't be delivered to a system without a valid registration label, and section 4 says you can't operate one. The prettiest tank in Conception Bay South is a lawn ornament once the date passes.
 
-If you're not sure how to read yours, [this guide to the HOST tag](/blog/how-to-read-host-tag/) walks through it with photos. If the date's already gone by, that's an [expired tank emergency](/expired-oil-tank-emergency-st-johns/), not a someday job. Call [(709) 800-3117](tel:+17098003117) and we'll get an inspector-tagged replacement moving.
+If you're not sure how to read yours, [this guide to the HOST tag](/blog/how-to-read-host-tag/) walks through it with photos. If the date's already gone by, that's an [expired tank emergency](/expired-oil-tank-emergency-st-johns/), not a someday job. Call [(709) 800-8265](tel:+17098008265) and we'll get an inspector-tagged replacement moving.
 
 ## Paint it, patch it, or replace it: what each option costs
 

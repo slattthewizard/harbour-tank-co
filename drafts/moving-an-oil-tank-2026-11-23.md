@@ -9,7 +9,7 @@ secondary_keywords: "relocate oil tank, move oil tank inside, move oil tank for 
 
 The deck plans are drawn, the framing crew wants the corner of the house clear by Monday, and your oil tank is sitting exactly where the posts go. Moving an oil tank sounds like a Saturday job with a dolly and a helper. It isn't, and the reasons are written into the regulations.
 
-The short version: you can move one, but the move is treated as a change to the system, and a licensed inspector has to look at it afterward. If you're weighing a move against a swap, call [(709) 800-3117](tel:+17098003117) and we'll tell you honestly which one makes more sense for your tag.
+The short version: you can move one, but the move is treated as a change to the system, and a licensed inspector has to look at it afterward. If you're weighing a move against a swap, call [(709) 800-8265](tel:+17098008265) and we'll tell you honestly which one makes more sense for your tag.
 
 ## Why moving an oil tank counts as an alteration
 

@@ -9,7 +9,7 @@ secondary_keywords: "oil tank legs, oil tank pad, oil tank base, leaning oil tan
 
 You're out with a shovel after a northeaster, clearing snow off the fill pipe, and the tank doesn't look right. One end sits a little lower than it did in October. The oil tank stand is the part nobody thinks about until it tilts, and by then the tank is leaning on its own piping.
 
-If that's your backyard right now, take a photo and send it through the [contact form](/#contact), or call [(709) 800-3117](tel:+17098003117) and we'll talk through what you're seeing. If the tag is close to expiring as well, the answer changes, and we'll get to that below.
+If that's your backyard right now, take a photo and send it through the [contact form](/#contact), or call [(709) 800-8265](tel:+17098008265) and we'll talk through what you're seeing. If the tag is close to expiring as well, the answer changes, and we'll get to that below.
 
 A 200-gallon steel tank holds about 900 litres of oil. Full, that's a lot of weight pressing through four small feet onto whatever's underneath. The footing isn't a detail. It's half the installation.
 

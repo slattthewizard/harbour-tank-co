@@ -13,7 +13,7 @@ faq:
   - question: "Can I just paint over rust on my oil tank?"
     answer: "Yes, if it's surface rust with solid steel underneath. Wire-brush the loose rust off, wipe the area clean, and apply a rust-inhibiting metal paint in two thin coats. Don't paint over flaking, pitting, or anything damp, because paint hides the problem without fixing it, and the inspector will want to see bare metal anyway."
   - question: "Will a delivery driver refuse to fill a rusty oil tank?"
-    answer: "They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call (709) 800-3117 and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged."
+    answer: "They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call (709) 800-8265 and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged."
   - question: "Does rust mean my oil tank is leaking?"
     answer: "Not by itself. Surface rust and streaks from fittings are common on tanks with years of safe life left. What signals a leak is wet rust, a drop of oil in a pit, a stain on the pad or floor, or a fresh fuel smell near the bottom of the tank. If you see any of those, stop testing it yourself and get a licensed inspector to look at it."
   - question: "Is a fibreglass tank worth the extra money if rust is the problem?"
@@ -33,7 +33,7 @@ The inside has it worse. Every time the tank sits half empty through a mild spel
 
 The province doesn't leave this to guesswork. Under the [Heating Oil Storage Tank System Regulations, 2003](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm), every registered tank in Newfoundland and Labrador carries a HOST tag with an expiry date. That date is based on the tank's steel gauge, outlet position and location, not on how it looks. A tank can be gleaming and still be illegal to fill, and a scruffy one can have years left. We'll come back to that.
 
-One thing before you go further. If the rust you found is wet, if there's a bead of oil sitting in it, or if you can smell fuel near the tank, stop reading and call [(709) 800-3117](tel:+17098003117). That line's answered 24 hours a day, and a weeping tank in a St. John's winter isn't something to sleep on.
+One thing before you go further. If the rust you found is wet, if there's a bead of oil sitting in it, or if you can smell fuel near the tank, stop reading and call [(709) 800-8265](tel:+17098008265). That line's answered 24 hours a day, and a weeping tank in a St. John's winter isn't something to sleep on.
 
 ## The four kinds of rust you'll see on a rusty oil tank
 
@@ -102,7 +102,7 @@ Fibreglass and double-wall tanks get a much longer life set by the administrator
 
 Two things follow from that table. First, those numbers are maximums, not guarantees. A badly rusted tank with years left on the tag can still be failed by the inspector or refused by the driver, which is what happened to Gerald. Second, once the tag expires, looks don't matter. Section 13 says heating oil can't be delivered to a system without a valid registration label, and section 4 says you can't operate one. The prettiest tank in Conception Bay South is a lawn ornament once the date passes.
 
-If you're not sure how to read yours, [this guide to the HOST tag](/blog/how-to-read-host-tag/) walks through it with photos. If the date's already gone by, that's an [expired tank emergency](/expired-oil-tank-emergency-st-johns/), not a someday job. Call [(709) 800-3117](tel:+17098003117) and we'll get an inspector-tagged replacement moving.
+If you're not sure how to read yours, [this guide to the HOST tag](/blog/how-to-read-host-tag/) walks through it with photos. If the date's already gone by, that's an [expired tank emergency](/expired-oil-tank-emergency-st-johns/), not a someday job. Call [(709) 800-8265](tel:+17098008265) and we'll get an inspector-tagged replacement moving.
 
 ## Paint it, patch it, or replace it: what each option costs
 
@@ -135,7 +135,7 @@ Yes, if it's surface rust with solid steel underneath. Wire-brush the loose rust
 
 ### Will a delivery driver refuse to fill a rusty oil tank?
 
-They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call (709) 800-3117 and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged.
+They can, and on the Avalon they do. Under the provincial regulations a driver who spots a deficiency has to report it, and a soft or weeping tank counts. An expired HOST tag is an automatic refusal no matter how the tank looks. If you've been refused, call (709) 800-8265 and treat it as urgent, because there's no second delivery coming until the tank is replaced and tagged.
 
 ### Does rust mean my oil tank is leaking?
 

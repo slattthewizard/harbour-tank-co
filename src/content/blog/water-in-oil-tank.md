@@ -37,7 +37,7 @@ Three things happen once water settles in:
 
 There's a paperwork side too. Under the province's [Heating Oil Storage Tank System Regulations](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm), a tank taken out of service after a leak or water intrusion has to be emptied, cleaned out and removed within 10 days instead of the usual 30. Delivery drivers are required to report deficiencies they spot, and nobody wants to learn about a tank problem from a note on the fill ticket in the middle of January.
 
-If you've already got a furnace that won't stay lit and you suspect water, don't keep hitting the reset button. Each reset floods the combustion chamber with unburned oil. [Call us at (709) 800-3117](tel:+17098003117) and we'll help you sort out whether it's a tank problem or a furnace problem before you spend money on the wrong fix.
+If you've already got a furnace that won't stay lit and you suspect water, don't keep hitting the reset button. Each reset floods the combustion chamber with unburned oil. [Call us at (709) 800-8265](tel:+17098008265) and we'll help you sort out whether it's a tank problem or a furnace problem before you spend money on the wrong fix.
 
 ## How Water Gets Into a Heating Oil Tank
 
@@ -159,7 +159,7 @@ One more scenario. Say a couple in Bay Roberts, Pat and Sheila, put in a heat pu
 
 They'd meant to deal with it "eventually." Under the regulations, a disconnected tank has to be emptied and removed within 30 days, so eventually was already past due. Removal and disposal ran them $500, and the weep was caught before it turned into a spill on the lawn. If you've got a retired tank sitting in the yard, don't let water finish the job. [Book a removal](/oil-tank-removal-st-johns/) and be done with it.
 
-If you'd like a second set of eyes on your tank before winter, [call (709) 800-3117](tel:+17098003117) or [request a free estimate online](/#contact). We cover St. John's, Mount Pearl, Paradise, CBS, Torbay, Portugal Cove-St. Philip's and out around the bay to Bay Roberts.
+If you'd like a second set of eyes on your tank before winter, [call (709) 800-8265](tel:+17098008265) or [request a free estimate online](/#contact). We cover St. John's, Mount Pearl, Paradise, CBS, Torbay, Portugal Cove-St. Philip's and out around the bay to Bay Roberts.
 
 ## Frequently Asked Questions
 

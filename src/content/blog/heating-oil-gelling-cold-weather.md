@@ -78,7 +78,7 @@ Sometimes gelling is the symptom that leads you to the real problem. Say your ta
 
 A 200-gallon tank holds about 900 litres, and installed prices include removal of the old one. Painted steel is $3,200, fibreglass is $3,850, so fibreglass costs $650 more. The installer's licensed inspector tags and registers the new system as part of the install. Our [oil tank replacement](/oil-tank-replacement-st-johns/) page explains how a swap works, and our [replacement cost page](/oil-tank-replacement-cost/) has the full numbers.
 
-If your furnace is locking out now, get the heat back first with your service tech and your supplier. Then, when it's warm again, call [(709) 800-3117](tel:+17098003117) or ask for a free written estimate so the next cold snap is somebody else's problem.
+If your furnace is locking out now, get the heat back first with your service tech and your supplier. Then, when it's warm again, call [(709) 800-8265](tel:+17098008265) or ask for a free written estimate so the next cold snap is somebody else's problem.
 
 ## Frequently asked questions
 

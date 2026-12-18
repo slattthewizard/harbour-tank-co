@@ -9,7 +9,7 @@ secondary_keywords: "oil tank gauge, 12 gauge oil tank, 14 gauge oil tank, oil t
 
 You're standing in the yard with a torch, reading the tag stamped on your tank, and the date is closer than you'd like. Picture a second tank, identical to look at, stamped five years further out. The reason is often gauge, and the 12 gauge vs 14 gauge oil tank question is worth five years of legal life.
 
-The short answer is that 12 gauge is the thicker steel, and the regulations reward it with five more years in every category. If you're trying to work out what your own tank is, call [(709) 800-3117](tel:+17098003117) or read on, because the details are quick to check.
+The short answer is that 12 gauge is the thicker steel, and the regulations reward it with five more years in every category. If you're trying to work out what your own tank is, call [(709) 800-8265](tel:+17098008265) or read on, because the details are quick to check.
 
 ## What gauge means on an oil tank
 

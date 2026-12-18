@@ -70,7 +70,7 @@ So a new vent cap or pipe can be an alteration, and under s.12(3) a licensed ins
 
 We wouldn't recommend anyone fit a vent alarm by trial and error. The installer should use the right part for your tank, follow the manufacturer's instructions and the province's installation manual, and have the work checked. Part prices vary, and we won't guess at them here. If you want a written price, [get a free written estimate](/#contact) and the line item will be on paper.
 
-If the real trouble is a tank that's old, rusted or past its tag, a new whistle won't save it. Our [rust on oil tank guide](/blog/rust-on-oil-tank/) helps you tell cosmetic wear from serious wear, and if the tag is close, call [(709) 800-3117](tel:+17098003117) and we'll look at the whole system rather than one pipe.
+If the real trouble is a tank that's old, rusted or past its tag, a new whistle won't save it. Our [rust on oil tank guide](/blog/rust-on-oil-tank/) helps you tell cosmetic wear from serious wear, and if the tag is close, call [(709) 800-8265](tel:+17098008265) and we'll look at the whole system rather than one pipe.
 
 ## When the whistle is a warning, not a nuisance
 

@@ -11,7 +11,7 @@ The northeaster finally drops around four in the morning. You check the power, t
 
 Oil tank storm damage is easy to miss in the dark and expensive to miss in daylight. A tank that's shifted a few centimetres on its legs, a vent plugged solid with ice, a line bent by a slab of snow off the roof: all of it looks like nothing until the furnace quits or the truck won't fill.
 
-If you can smell oil, or the tank has moved, jump to the [expired and damaged tank emergency page](/expired-oil-tank-emergency-st-johns/) or call [(709) 800-3117](tel:+17098003117). Otherwise, put your boots on and walk the tank in this order.
+If you can smell oil, or the tank has moved, jump to the [expired and damaged tank emergency page](/expired-oil-tank-emergency-st-johns/) or call [(709) 800-8265](tel:+17098008265). Otherwise, put your boots on and walk the tank in this order.
 
 ## Start with the walk-around, not the furnace
 

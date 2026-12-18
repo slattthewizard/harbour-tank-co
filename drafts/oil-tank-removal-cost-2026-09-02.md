@@ -28,7 +28,7 @@ Nobody on the Avalon publishes prices, so most people call three companies and g
 | After-hours or emergency call-out | Varies by contractor | Ask before you book; we put ours in writing |
 | Site visit and written estimate | Free | Anywhere on the Northeast Avalon, CBS or Conception Bay North |
 
-If you'd rather skip the reading and get a number for your own house, [call (709) 800-3117](tel:+17098003117) or [ask for a free written estimate](/#contact). We'll tell you what it costs before anyone picks up a tool.
+If you'd rather skip the reading and get a number for your own house, [call (709) 800-8265](tel:+17098008265) or [ask for a free written estimate](/#contact). We'll tell you what it costs before anyone picks up a tool.
 
 ## Outdoor tank removal: why it's a flat $500
 
@@ -92,7 +92,7 @@ Why does waiting cost more? Three reasons.
 - **Closing day.** "I'll deal with it later" tends to become "the buyers' lawyer wants proof it's gone" the week before a sale. Insurers and realtors ask about tank registration all the time.
 - **Winter.** Digging a tank out of a snowdrift in January takes longer than lifting it off a dry stand in September, and after-hours calls carry rates that daytime bookings don't.
 
-If your tag has already expired and the driver has refused delivery, that's a different urgency again. Start with our [expired oil tank emergency](/expired-oil-tank-emergency-st-johns/) page, and if it's cold in the house, [call (709) 800-3117](tel:+17098003117). The line is answered around the clock.
+If your tag has already expired and the driver has refused delivery, that's a different urgency again. Start with our [expired oil tank emergency](/expired-oil-tank-emergency-st-johns/) page, and if it's cold in the house, [call (709) 800-8265](tel:+17098008265). The line is answered around the clock.
 
 A word on safety before you do anything yourself. Shutting the supply valve at the tank is fine if you can reach it easily. Anything past that, like disconnecting lines, moving a tank, or cutting one open, is a job for a crew with the right gear and a place to send the oil.
 

@@ -98,7 +98,7 @@ Say your tank is a few years from its stamped date and you're deciding whether t
 
 If you're weighing steel against a longer-lived tank, the [fibreglass and double-wall upgrade](/fibreglass-oil-tank-upgrade-st-johns/) page explains the options, and a longer-lived tank usually means fewer worries about what's collecting on the floor of the shell. The price guide at [oil tank replacement cost](/oil-tank-replacement-cost/) lays out the installed figures.
 
-For a pre-winter run through the tag, the stick, the vent, the legs and the filter together, [the winter checklist](/blog/oil-tank-winter-checklist/) has it in order. When you're ready for numbers on your own tank, call [(709) 800-3117](tel:+17098003117) or get a free written estimate through the [contact form](/#contact).
+For a pre-winter run through the tag, the stick, the vent, the legs and the filter together, [the winter checklist](/blog/oil-tank-winter-checklist/) has it in order. When you're ready for numbers on your own tank, call [(709) 800-8265](tel:+17098008265) or get a free written estimate through the [contact form](/#contact).
 
 ## Frequently asked questions
 

@@ -11,7 +11,7 @@ The delivery driver read the tag on the side of your tank, said nothing, and dro
 
 That's Newfoundland oil tank regulations doing exactly what they're built to do. The rules sit in a document called NLR 60/03, made under the Environmental Protection Act, and almost nobody reads them until one of them stops a delivery cold. You don't need to read the whole regulation. You need to know the six or seven parts of it that actually touch your house, and what each one means for you this fall.
 
-If you're staring at a tag right now and none of this makes sense yet, call [(709) 800-3117](tel:+17098003117) and we'll tell you plainly where you stand before you spend a dollar on anything.
+If you're staring at a tag right now and none of this makes sense yet, call [(709) 800-8265](tel:+17098008265) and we'll tell you plainly where you stand before you spend a dollar on anything.
 
 ## What Newfoundland's oil tank regulations cover
 
@@ -84,7 +84,7 @@ There's no grace period. An expired tag is expired the day the month rolls over,
 
 The regulations also carry penalties under the Environmental Protection Act for non-compliance, though we won't guess at a dollar figure here since it depends on the violation and the department's own process. What we can say plainly: the cost of ignoring a tag is never smaller than the cost of swapping the tank before it expires.
 
-With the first frost only a few weeks off and delivery trucks already running their fall routes, this is exactly the season to check your date rather than assume it. If the tag on your tank has you second-guessing anything, call [(709) 800-3117](tel:+17098003117) for a free written estimate before the fall rush fills our schedule.
+With the first frost only a few weeks off and delivery trucks already running their fall routes, this is exactly the season to check your date rather than assume it. If the tag on your tank has you second-guessing anything, call [(709) 800-8265](tel:+17098008265) for a free written estimate before the fall rush fills our schedule.
 
 ## Frequently asked questions
 

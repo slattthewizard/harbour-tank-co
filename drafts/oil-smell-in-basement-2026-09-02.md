@@ -26,7 +26,7 @@ Call now if you see any of these:
 
 If any of those match, shut the furnace off at the emergency switch (usually a red switch at the top of the basement stairs), open a window if you can, and keep kids and pets upstairs. Don't run a fan across the spill. Don't try to move the tank, drain it, or patch a pinhole with putty or tape. A tank that's weeping today can let go tomorrow.
 
-Then call our 24/7 emergency line at [(709) 800-3117](tel:+17098003117). A leaking tank on the Avalon is a same-day problem, not a next-week one, and our installers handle the tank, the oil, and the paperwork that follows. Our guide on [what to do when an oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) covers the first hour in detail.
+Then call our 24/7 emergency line at [(709) 800-8265](tel:+17098008265). A leaking tank on the Avalon is a same-day problem, not a next-week one, and our installers handle the tank, the oil, and the paperwork that follows. Our guide on [what to do when an oil tank is leaking](/blog/oil-tank-leaking-what-to-do/) covers the first hour in detail.
 
 One more thing worth knowing. Under Newfoundland and Labrador's [Heating Oil Storage Tank System Regulations](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060.htm), a tank that has leaked must be emptied and removed within 10 days, with 30 days to finish the cleanup. That clock is why we say call the moment you confirm a leak, not after a week of thinking about it.
 
@@ -137,7 +137,7 @@ Keep an eye on it if the smell started with a delivery, the towel came up clean,
 
 Make the call if:
 
-- The towel came up oily at the tank seam, the bottom, or the outlet. That's a tank job, and it's the [24/7 line](tel:+17098003117).
+- The towel came up oily at the tank seam, the bottom, or the outlet. That's a tank job, and it's the [24/7 line](tel:+17098008265).
 - The line is stained, crusted, or wet anywhere along its run.
 - The smell is still there three days after a delivery and you can't find a source.
 - The HOST tag is expired or expires within the year. A driver can't fill a tank without a valid tag and has to report any leak they spot, so our [expired tank emergency page](/expired-oil-tank-emergency-st-johns/) explains what to do if you've already been refused.
@@ -146,7 +146,7 @@ Make the call if:
 
 One thing not to do: don't hose oil down the floor drain or out the door. If oil has reached soil, a drain, or water, it has to be reported to the province's 24-hour environmental emergencies line. The province's [Petroleum Storage and Management page](https://www.gov.nl.ca/eccc/env-protection/petroleum/) has the details, and our guide on [reporting an oil spill in Newfoundland](/blog/oil-tank-leaking-what-to-do/) walks you through the call.
 
-Ready to get it sorted? Call [(709) 800-3117](tel:+17098003117) or [request a free written estimate](/#contact). We serve St. John's, Mount Pearl, Paradise, Conception Bay South, Torbay, Portugal Cove-St. Philip's, and out to Bay Roberts, licensed and insured.
+Ready to get it sorted? Call [(709) 800-8265](tel:+17098008265) or [request a free written estimate](/#contact). We serve St. John's, Mount Pearl, Paradise, Conception Bay South, Torbay, Portugal Cove-St. Philip's, and out to Bay Roberts, licensed and insured.
 
 ## Frequently Asked Questions
 

@@ -15,7 +15,7 @@ It also matters more right now than it did back in July. September and October a
 
 ## The photo that starts the oil tank replacement process
 
-Nearly every job starts the same way. You send a photo of the HOST tag, the metal one with the six-digit number and the stamped expiry, and if the tag's already expired or you're not sure what you're looking at, [call (709) 800-3117](tel:+17098003117) before you do anything else. We read the number, ask how old the tank looks, whether it sits inside or out, and give you a straight answer about whether it needs to go now or can wait until spring.
+Nearly every job starts the same way. You send a photo of the HOST tag, the metal one with the six-digit number and the stamped expiry, and if the tag's already expired or you're not sure what you're looking at, [call (709) 800-8265](tel:+17098008265) before you do anything else. We read the number, ask how old the tank looks, whether it sits inside or out, and give you a straight answer about whether it needs to go now or can wait until spring.
 
 A few other things come up in that first call, too. Is the tank outdoor steel that's spent years taking the salt air and the freeze-thaw straight on, or an indoor tank in a basement that's aged more slowly but is harder to get at? Has it ever run dry, or sat half-empty for a season, which lets condensation build on the floor of the tank where nobody can see it? None of that changes the legal date on the tag, but it does change how urgent the swap is underneath that date.
 
@@ -88,7 +88,7 @@ The [regulations](https://www.assembly.nl.ca/legislation/sr/regulations/rc030060
 
 The old tank leaves the property the same day it comes out, on the same truck. That matters more than it sounds. The regulations give an owner 30 days to empty, dismantle and dispose of a disconnected tank, but when the old one rolls off site the same day, that clock never has a reason to start.
 
-Before the crew leaves, we book your first delivery on the new tank. If your tag's getting close and you'd rather not think about any of this again until spring, [call (709) 800-3117](tel:+17098003117) or get a free written estimate before the fall rush books the calendar solid. Keep the paperwork, the tag number and the confirmation of registration in the same drawer as your furnace records. You'll want it again at renewal, at tax time, or the day you decide to sell.
+Before the crew leaves, we book your first delivery on the new tank. If your tag's getting close and you'd rather not think about any of this again until spring, [call (709) 800-8265](tel:+17098008265) or get a free written estimate before the fall rush books the calendar solid. Keep the paperwork, the tag number and the confirmation of registration in the same drawer as your furnace records. You'll want it again at renewal, at tax time, or the day you decide to sell.
 
 ## Frequently asked questions
 

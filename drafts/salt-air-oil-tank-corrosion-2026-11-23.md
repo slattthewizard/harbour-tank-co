@@ -9,7 +9,7 @@ secondary_keywords: "salt air and oil tanks, coastal oil tank rust, oil tank rus
 
 You run a finger along the side of your oil tank and it comes away gritty, with a faint white film that wasn't there in the spring. It's the sort of thing you only notice with a torch on a February night. Salt air oil tank corrosion doesn't make a noise. It builds up in the damp, in the places you don't look.
 
-If you've noticed rust on a tank near the water, or you aren't sure what your tag says, send a photo through the [contact form](/#contact) and we'll tell you what we see. If the tank has already failed a delivery check, call [(709) 800-3117](tel:+17098003117).
+If you've noticed rust on a tank near the water, or you aren't sure what your tag says, send a photo through the [contact form](/#contact) and we'll tell you what we see. If the tank has already failed a delivery check, call [(709) 800-8265](tel:+17098008265).
 
 The Avalon coast is hard on outdoor steel. Wind drives salt spray inland, fog leaves a damp film, and the freeze-thaw cycle opens up whatever the weather has loosened. Where the tank sits on the lot makes a bigger difference than most people expect.
 

@@ -15,7 +15,7 @@ faq:
   - question: "Does a valid tag guarantee coverage?"
     answer: "No. A current tag means the tank is legally allowed to operate, which is a different question from what your specific policy covers and excludes. Read your policy's wording on escape-of-fuel-oil coverage, or ask your broker to walk you through it in plain terms."
   - question: "Is a leak covered if the tag had already expired?"
-    answer: "That depends entirely on your policy's wording, and an insurer may reasonably ask why a system that wasn't legally allowed to operate was still in use. It's one more reason not to let a tag lapse in the first place. If yours has, (709) 800-3117 gets you a written estimate for a new tag and registration."
+    answer: "That depends entirely on your policy's wording, and an insurer may reasonably ask why a system that wasn't legally allowed to operate was still in use. It's one more reason not to let a tag lapse in the first place. If yours has, (709) 800-8265 gets you a written estimate for a new tag and registration."
   - question: "Do I have to tell my insurer when I replace the tank?"
     answer: "Check your own policy's terms, but telling them is rarely a bad idea. A new tank with a fresh tag and a much longer legal life is generally the kind of update an insurer wants on file, not the kind you'd need to hide from them."
 ---
@@ -68,7 +68,7 @@ The rules behind all of this are worth understanding in plain language rather th
 
 A retired teacher in Torbay found her tag had lapsed eighteen months earlier, tucked behind a downspout she'd never had reason to look at closely. Nothing had gone wrong yet, and the tank looked fine from where she stood. But the discovery came up in exactly the wrong week, right as she was shopping for new coverage after a move, and a 'how long have you known' conversation isn't one anyone wants to have with an insurer after the fact instead of before it.
 
-If your own tag has already expired, don't wait on a renewal letter to force the issue. Call [(709) 800-3117](tel:+17098003117) and we'll get a licensed inspector out to tag and register a new system before the season makes the job harder.
+If your own tag has already expired, don't wait on a renewal letter to force the issue. Call [(709) 800-8265](tel:+17098008265) and we'll get a licensed inspector out to tag and register a new system before the season makes the job harder.
 
 ## What to do on the day of a leak so the claim survives
 
@@ -99,7 +99,7 @@ Some insurers do decline or adjust terms around tanks that are close to the end 
 No. A current tag means the tank is legally allowed to operate, which is a different question from what your specific policy covers and excludes. Read your policy's wording on escape-of-fuel-oil coverage, or ask your broker to walk you through it in plain terms.
 
 ### Is a leak covered if the tag had already expired?
-That depends entirely on your policy's wording, and an insurer may reasonably ask why a system that wasn't legally allowed to operate was still in use. It's one more reason not to let a tag lapse in the first place. If yours has, [(709) 800-3117](tel:+17098003117) gets you a written estimate for a new tag and registration.
+That depends entirely on your policy's wording, and an insurer may reasonably ask why a system that wasn't legally allowed to operate was still in use. It's one more reason not to let a tag lapse in the first place. If yours has, [(709) 800-8265](tel:+17098008265) gets you a written estimate for a new tag and registration.
 
 ### Do I have to tell my insurer when I replace the tank?
 Check your own policy's terms, but telling them is rarely a bad idea. A new tank with a fresh tag and a much longer legal life is generally the kind of update an insurer wants on file, not the kind you'd need to hide from them.

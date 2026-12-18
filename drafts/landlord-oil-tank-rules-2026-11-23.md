@@ -9,7 +9,7 @@ secondary_keywords: "landlord oil tank rules, rental property oil tank, tenant o
 
 Say a text lands before seven on a cold morning: the rental is chilly, and the fuel truck left without filling the tank. Whose problem is that? Under the province's regulations, landlord oil tank responsibility comes down to one word, "owner", and it doesn't always mean who you'd guess.
 
-If you're a landlord with an oil-heated rental and you aren't sure where the tag stands, send a photo of it through the [contact form](/#contact). We'll read it and tell you what you've got. For a tank that's already run out, call [(709) 800-3117](tel:+17098003117).
+If you're a landlord with an oil-heated rental and you aren't sure where the tag stands, send a photo of it through the [contact form](/#contact). We'll read it and tell you what you've got. For a tank that's already run out, call [(709) 800-8265](tel:+17098008265).
 
 One caution first. This isn't legal advice, and we don't cover tenancy law. What follows is how the oil tank regulations read, in plain words. Your lease and your own lawyer settle the rest.
 

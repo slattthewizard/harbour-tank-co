@@ -87,7 +87,7 @@ In late spring, read the tag and the stick, and decide on the fill. In midsummer
 
 If anything looks off along the way, such as a wet patch, a smell, or water on the stick, treat it as a priority. The department's petroleum page explains the owner's duties around leaks and water intrusion: [the province's petroleum storage page](https://www.gov.nl.ca/eccc/env-protection/petroleum/).
 
-When you want the tag dated and a free written estimate for a swap before the season turns, call [(709) 800-3117](tel:+17098003117) and we'll book a visit.
+When you want the tag dated and a free written estimate for a swap before the season turns, call [(709) 800-8265](tel:+17098008265) and we'll book a visit.
 
 ## Frequently asked questions
 

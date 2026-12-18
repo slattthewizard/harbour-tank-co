@@ -86,7 +86,7 @@ Ask whether replacing now costs you less than a credit later. Compare the instal
 
 If you're thinking about getting rid of oil entirely, [what it costs to switch from oil to electric heat](/blog/oil-to-electric-conversion-cost/) covers that route, but it's rarely a pre-sale project. Most sellers pick a tank swap or a credit and move on.
 
-When you've got your tag photo and a rough timeline, call [(709) 800-3117](tel:+17098003117) and we'll tell you what a swap would take and whether it fits before your closing date.
+When you've got your tag photo and a rough timeline, call [(709) 800-8265](tel:+17098008265) and we'll tell you what a swap would take and whether it fits before your closing date.
 
 ## Frequently asked questions
 
